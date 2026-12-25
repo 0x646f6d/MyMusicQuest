@@ -5,6 +5,8 @@ export interface Song {
   /** Original release year (manually verified, not taken from Spotify). */
   year: number;
   genre: string;
+  /** Further genres the song can also be filtered by. */
+  moreGenres?: string[];
   /** Optional: pin an exact Spotify track. Otherwise it is resolved via search. */
   spotifyUri?: string;
 }

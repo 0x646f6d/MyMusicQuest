@@ -19,6 +19,15 @@ export function validateSongs(songs: unknown[], currentYear = new Date().getFull
     if (song.spotifyUri !== undefined && !SPOTIFY_TRACK_URI.test(song.spotifyUri)) {
       problems.push(`${label}: ungültige spotifyUri ${song.spotifyUri}`);
     }
+    if (
+      song.moreGenres !== undefined &&
+      !(
+        Array.isArray(song.moreGenres) &&
+        song.moreGenres.every((g) => typeof g === 'string' && g.trim() && g !== song.genre)
+      )
+    ) {
+      problems.push(`${label}: ungültige moreGenres`);
+    }
     if (song.id) {
       if (ids.has(song.id)) problems.push(`${label}: doppelte id`);
       ids.add(song.id);

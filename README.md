@@ -45,7 +45,7 @@ Für Playwright mit einem vorinstallierten Chromium: `CHROMIUM_PATH=/pfad/zu/chr
 
 ## Lieder pflegen
 
-`src/data/songs.json` enthält pro Lied `id`, `title`, `artist`, `year` (Original-Erscheinungsjahr, manuell geprüft), `genre` und optional `spotifyUri`. Ohne `spotifyUri` sucht die App den Track per Spotify-Suche und merkt ihn sich im Browser. Liefert die Suche die falsche Version (Live, Cover), die `spotifyUri` fest eintragen (Spotify → Teilen → Song-Link kopieren → `spotify:track:<ID>`).
+`src/data/songs.json` enthält pro Lied `id`, `title`, `artist`, `year` (Original-Erscheinungsjahr, manuell geprüft), `genre` und optional `moreGenres` (weitere Kategorien, z. B. `["Songcontest"]`) und `spotifyUri`. Bei Songcontest-Liedern zählt das Jahr des Contests. Ohne `spotifyUri` sucht die App den Track per Spotify-Suche und merkt ihn sich im Browser. Liefert die Suche die falsche Version (Live, Cover), die `spotifyUri` fest eintragen (Spotify → Teilen → Song-Link kopieren → `spotify:track:<ID>`).
 
 ## Deployment
 

@@ -1432,14 +1432,16 @@
     "title": "Refrain",
     "artist": "Lys Assia",
     "year": 1956,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "walter-andreas-schwarz-im-wartesaal-zum-grossen-glueck",
     "title": "Im Wartesaal zum großen Glück",
     "artist": "Walter Andreas Schwarz",
     "year": 1956,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "peter-alexander-komm-und-bedien-dich",
@@ -1704,8 +1706,9 @@
     "id": "margot-hielscher-fuer-zwei-groschen-musik",
     "title": "Für zwei Groschen Musik",
     "artist": "Margot Hielscher",
-    "year": 1957,
-    "genre": "Schlager"
+    "year": 1958,
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "peter-alexander-im-wei-en-r-l",
@@ -1761,7 +1764,8 @@
     "title": "Nel Blu Dipinto di Blu (Volare)",
     "artist": "Domenico Modugno",
     "year": 1958,
-    "genre": "Pop"
+    "genre": "Pop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "elvis-presley-a-fool-such-as-i",
@@ -2321,7 +2325,8 @@
     "title": "Heute Abend wollen wir tanzen geh'n",
     "artist": "Alice & Ellen Kessler",
     "year": 1959,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "lolita-seemann-deine-heimat-ist-das-meer",
@@ -2580,7 +2585,8 @@
     "title": "Bonne nuit ma chérie",
     "artist": "Wyn Hoop",
     "year": 1960,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "trude-herr-ich-will-keine-schokolade",
@@ -2839,7 +2845,8 @@
     "title": "Einmal sehen wir uns wieder",
     "artist": "Lale Andersen",
     "year": 1961,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "peter-alexander-bitte-geh-nicht-fort",
@@ -2951,7 +2958,8 @@
     "title": "Zwei kleine Italiener",
     "artist": "Conny Froboess",
     "year": 1962,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "pat-boone-speedy-gonzales",
@@ -3371,7 +3379,8 @@
     "title": "Marcel",
     "artist": "Heidi Brühl",
     "year": 1963,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "peter-alexander-sag-mir-was-du-denkst",
@@ -3392,7 +3401,8 @@
     "title": "Warum nur warum",
     "artist": "Udo Jürgens",
     "year": 1964,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "dean-martin-everybody-loves-somebody",
@@ -3623,7 +3633,8 @@
     "title": "Man gewöhnt sich so schnell an das Schöne",
     "artist": "Nora Nova",
     "year": 1964,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "gitte-rex-gildo-jetzt-dreht-die-welt-sich-nur-um-dich",
@@ -3637,7 +3648,8 @@
     "title": "Sag ihr ich lass sie grüßen",
     "artist": "Udo Jürgens",
     "year": 1965,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "peter-alexander-heidschi-bumbeidschi",
@@ -3896,7 +3908,8 @@
     "title": "Paradies, wo bist du?",
     "artist": "Ulla Wiesner",
     "year": 1965,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "udo-j-rgens-es-wird-abend",
@@ -3910,7 +3923,8 @@
     "title": "Merci Chérie",
     "artist": "Udo Jürgens",
     "year": 1966,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "freddy-quinn-hundert-mann-und-ein-befehl",
@@ -4197,7 +4211,8 @@
     "title": "Die Zeiger der Uhr",
     "artist": "Margot Eskens",
     "year": 1966,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "udo-j-rgens-immer-wieder-geht-die-sonne-auf",
@@ -4323,7 +4338,8 @@
     "title": "Puppet on a String",
     "artist": "Sandie Shaw",
     "year": 1967,
-    "genre": "Pop"
+    "genre": "Pop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "cream-sunshine-of-your-love",
@@ -4491,7 +4507,8 @@
     "title": "Anouschka",
     "artist": "Inge Brück",
     "year": 1967,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "udo-j-rgens-cottonfields",
@@ -4533,7 +4550,8 @@
     "title": "Congratulations",
     "artist": "Cliff Richard",
     "year": 1968,
-    "genre": "Pop"
+    "genre": "Pop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "herb-alpert-this-guy-s-in-love-with-you",
@@ -4827,7 +4845,8 @@
     "title": "Ein Hoch der Liebe",
     "artist": "Wencke Myhre",
     "year": 1968,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "heintje-du-sollst-nicht-weinen",
@@ -5156,7 +5175,8 @@
     "title": "Primaballerina",
     "artist": "Siw Malmkvist",
     "year": 1969,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "heino-caramba-caracho-ein-whisky",
@@ -5471,7 +5491,8 @@
     "title": "Wunder gibt es immer wieder",
     "artist": "Katja Ebstein",
     "year": 1970,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "mary-roos-arizona-man",
@@ -5849,7 +5870,8 @@
     "title": "Diese Welt",
     "artist": "Katja Ebstein",
     "year": 1971,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "mireille-mathieu-akropolis-adieu",
@@ -6241,7 +6263,8 @@
     "title": "Nur die Liebe läßt uns leben",
     "artist": "Mary Roos",
     "year": 1972,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "arik-brauer-sein-k-pferl-im-sand",
@@ -6619,7 +6642,8 @@
     "title": "Junger Tag",
     "artist": "Gitte",
     "year": 1973,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "waterloo-robinson-hollywood",
@@ -6682,7 +6706,8 @@
     "title": "Waterloo",
     "artist": "ABBA",
     "year": 1974,
-    "genre": "Pop"
+    "genre": "Pop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "barry-white-can-t-get-enough-of-your-love-babe",
@@ -6969,7 +6994,8 @@
     "title": "Die Sommermelodie",
     "artist": "Cindy & Bert",
     "year": 1974,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "vicky-leandros-ich-hab-die-liebe-geweint",
@@ -7305,7 +7331,8 @@
     "title": "Ein Lied kann eine Brücke sein",
     "artist": "Joy Fleming",
     "year": 1975,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "marianne-rosenberg-er-gehoert-zu-mir",
@@ -7354,7 +7381,8 @@
     "title": "My Little World",
     "artist": "Waterloo",
     "year": 1976,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "udo-j-rgens-aber-bitte-mit-sahne",
@@ -7438,7 +7466,8 @@
     "title": "Save Your Kisses for Me",
     "artist": "Brotherhood of Man",
     "year": 1976,
-    "genre": "Pop"
+    "genre": "Pop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "chicago-if-you-leave-me-now",
@@ -8453,7 +8482,8 @@
     "title": "Feuer",
     "artist": "Ireen Sheer",
     "year": 1978,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "wolfgang-petry-gianna",
@@ -8621,7 +8651,8 @@
     "title": "Dschinghis Khan",
     "artist": "Dschinghis Khan",
     "year": 1979,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "m-pop-muzik",
@@ -8950,7 +8981,8 @@
     "title": "What's Another Year",
     "artist": "Johnny Logan",
     "year": 1980,
-    "genre": "Pop"
+    "genre": "Pop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "kool-the-gang-celebration",
@@ -9160,7 +9192,8 @@
     "title": "Theater",
     "artist": "Katja Ebstein",
     "year": 1980,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "truck-stop-der-wilde-wilde-westen",
@@ -9405,7 +9438,8 @@
     "title": "Making Your Mind Up",
     "artist": "Bucks Fizz",
     "year": 1981,
-    "genre": "Pop"
+    "genre": "Pop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "gottlieb-wendehals-polon-se-blankenese",
@@ -9573,7 +9607,8 @@
     "title": "Johnny Blue",
     "artist": "Lena Valaitis",
     "year": 1981,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "hoffmann-hoffmann-himbeereis-zum-fruehstueck",
@@ -9776,7 +9811,8 @@
     "title": "Ein bißchen Frieden",
     "artist": "Nicole",
     "year": 1982,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "orchestral-manoeuvres-in-the-dark-maid-of-orleans",
@@ -10308,7 +10344,8 @@
     "title": "Rücksicht",
     "artist": "Hoffmann & Hoffmann",
     "year": 1983,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "georg-danzer-wei-e-pferde",
@@ -10651,7 +10688,8 @@
     "title": "Aufrecht geh'n",
     "artist": "Mary Roos",
     "year": 1984,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "drafi-deutscher-tief-unter-meiner-haut",
@@ -11008,7 +11046,8 @@
     "title": "Für alle",
     "artist": "Wind",
     "year": 1985,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "klaus-klaus-an-der-nordseekueste",
@@ -11400,7 +11439,8 @@
     "title": "Über die Brücke geh'n",
     "artist": "Ingrid Peters",
     "year": 1986,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "g-g-anderson-maedchen-maedchen",
@@ -11729,7 +11769,8 @@
     "title": "Lass die Sonne in dein Herz",
     "artist": "Wind",
     "year": 1987,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "juergen-von-der-lippe-guten-morgen-liebe-sorgen",
@@ -11813,7 +11854,8 @@
     "title": "Lisa Mona Lisa",
     "artist": "Wilfried",
     "year": 1988,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "eav-an-der-copacabana",
@@ -12079,7 +12121,8 @@
     "title": "Lied für einen Freund",
     "artist": "Maxi & Chris Garden",
     "year": 1988,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "roland-kaiser-ich-glaub-es-geht-schon-wieder-los",
@@ -12135,7 +12178,8 @@
     "title": "Nur ein Lied",
     "artist": "Thomas Forstner",
     "year": 1989,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "bobby-brown-my-prerogative",
@@ -12436,7 +12480,8 @@
     "title": "Flieger",
     "artist": "Nino de Angelo",
     "year": 1989,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "die-flippers-lotosblume",
@@ -12842,7 +12887,8 @@
     "title": "Frei zu leben",
     "artist": "Chris Kempers & Daniel Kovac",
     "year": 1990,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "kastelruther-spatzen-traenen-passen-nicht-zu-dir",
@@ -12905,7 +12951,8 @@
     "title": "Venedig im Regen",
     "artist": "Thomas Forstner",
     "year": 1991,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "bryan-adams-everything-i-do-i-do-it-for-you",
@@ -13157,7 +13204,8 @@
     "title": "Dieser Traum darf niemals sterben",
     "artist": "Atlantis 2000",
     "year": 1991,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "dirk-busch-liebst-du-auch-den-rauhen-wind",
@@ -13507,7 +13555,8 @@
     "title": "Träume sind für alle da",
     "artist": "Wind",
     "year": 1992,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "nicole-mit-dir-vielleicht",
@@ -13570,7 +13619,8 @@
     "title": "Maria Magdalena",
     "artist": "Tony Wegas",
     "year": 1993,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "4-non-blondes-what-s-up",
@@ -14480,7 +14530,8 @@
     "title": "Verliebt in dich",
     "artist": "Stone & Stone",
     "year": 1995,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "falco-mutter-der-mann-mit-dem-koks-ist-da",
@@ -15103,7 +15154,8 @@
     "title": "Zeit",
     "artist": "Bianca Shomburg",
     "year": 1997,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "michelle-wie-flammen-im-wind",
@@ -15411,7 +15463,8 @@
     "title": "Guildo hat euch lieb!",
     "artist": "Guildo Horn",
     "year": 1998,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "wolfgang-petry-einfach-geil",
@@ -15782,7 +15835,8 @@
     "title": "All to You",
     "artist": "The Rounder Girls",
     "year": 2000,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "n-sync-bye-bye-bye",
@@ -16384,7 +16438,8 @@
     "title": "Wer Liebe lebt",
     "artist": "Michelle",
     "year": 2001,
-    "genre": "Schlager"
+    "genre": "Schlager",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "olaf-henning-cowboy-und-indianer",
@@ -16433,7 +16488,8 @@
     "title": "Say a Word",
     "artist": "Manuel Ortega",
     "year": 2002,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "avril-lavigne-complicated",
@@ -16734,7 +16790,8 @@
     "title": "Weil der Mensch zählt",
     "artist": "Alf Poier",
     "year": 2003,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "dj-tzi-feat-eric-dikeb-burger-dance",
@@ -17434,7 +17491,8 @@
     "title": "Y así",
     "artist": "Global Kryner",
     "year": 2005,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "christina-st-rmer-engel-fliegen-einsam",
@@ -19184,7 +19242,8 @@
     "title": "Satellite",
     "artist": "Lena",
     "year": 2010,
-    "genre": "Pop"
+    "genre": "Pop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "shakira-waka-waka-this-time-for-africa",
@@ -19401,7 +19460,8 @@
     "title": "The Secret Is Love",
     "artist": "Nadine Beiler",
     "year": 2011,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "trackshittaz-guuugarutz",
@@ -19856,7 +19916,8 @@
     "title": "Euphoria",
     "artist": "Loreen",
     "year": 2012,
-    "genre": "Pop"
+    "genre": "Pop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "maroon-5-one-more-night",
@@ -20353,7 +20414,8 @@
     "title": "Rise Like a Phoenix",
     "artist": "Conchita Wurst",
     "year": 2014,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "julian-le-play-rollercoaster",
@@ -21221,7 +21283,8 @@
     "title": "Loin d'ici",
     "artist": "Zoë",
     "year": 2016,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "adele-send-my-love",
@@ -22019,7 +22082,8 @@
     "title": "Nobody but You",
     "artist": "Cesár Sampson",
     "year": 2018,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "granada-die-stodt",
@@ -23195,7 +23259,8 @@
     "title": "Zitti e Buoni",
     "artist": "Maneskin",
     "year": 2021,
-    "genre": "Pop"
+    "genre": "Pop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "olivia-rodrigo-drivers-license",
@@ -23846,7 +23911,8 @@
     "title": "Who the Hell Is Edgar?",
     "artist": "Teya & Salena",
     "year": 2023,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "wanda-bei-niemand-anders",
@@ -23937,7 +24003,8 @@
     "title": "Tattoo",
     "artist": "Loreen",
     "year": 2023,
-    "genre": "Pop"
+    "genre": "Pop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "udo-lindenberg-apache-207-komet",
@@ -24203,7 +24270,8 @@
     "title": "We Will Rave",
     "artist": "Kaleen",
     "year": 2024,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "pizzera-jaus-zirkusprinz",
@@ -24581,7 +24649,8 @@
     "title": "Wasted Love",
     "artist": "JJ",
     "year": 2025,
-    "genre": "Austropop"
+    "genre": "Austropop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "pizzera-jaus-zweifelturm",
@@ -25092,7 +25161,8 @@
     "title": "Bangaranga",
     "artist": "Dara",
     "year": 2026,
-    "genre": "Pop"
+    "genre": "Pop",
+    "moreGenres": ["Songcontest"]
   },
   {
     "id": "drake-janice-stfu",
@@ -25310,5 +25380,3015 @@
     "artist": "Yellowcard feat. Good Charlotte",
     "year": 2026,
     "genre": "Rock"
+  },
+  {
+    "id": "lys-assia-das-alte-karussell",
+    "title": "Das alte Karussell",
+    "artist": "Lys Assia",
+    "year": 1956,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "freddy-quinn-so-geht-das-jede-nacht",
+    "title": "So geht das jede Nacht",
+    "artist": "Freddy Quinn",
+    "year": 1956,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "jetty-paerl-de-vogels-van-holland",
+    "title": "De vogels van Holland",
+    "artist": "Jetty Paerl",
+    "year": 1956,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "franca-raimondi-aprite-le-finestre",
+    "title": "Aprite le finestre",
+    "artist": "Franca Raimondi",
+    "year": 1956,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "corry-brokken-net-als-toen",
+    "title": "Net als toen",
+    "artist": "Corry Brokken",
+    "year": 1957,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "margot-hielscher-telefon-telefon",
+    "title": "Telefon, Telefon",
+    "artist": "Margot Hielscher",
+    "year": 1957,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "paule-desjardins-la-belle-amour",
+    "title": "La belle amour",
+    "artist": "Paule Desjardins",
+    "year": 1957,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "birthe-wilke-gustav-winckler-skibet-skal-sejle-i-nat",
+    "title": "Skibet skal sejle i nat",
+    "artist": "Birthe Wilke & Gustav Winckler",
+    "year": 1957,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "nunzio-gallo-corde-della-mia-chitarra",
+    "title": "Corde della mia chitarra",
+    "artist": "Nunzio Gallo",
+    "year": 1957,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "andre-claveau-dors-mon-amour",
+    "title": "Dors, mon amour",
+    "artist": "André Claveau",
+    "year": 1958,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "lys-assia-giorgio",
+    "title": "Giorgio",
+    "artist": "Lys Assia",
+    "year": 1958,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "alice-babs-lilla-stjaerna",
+    "title": "Lilla stjärna",
+    "artist": "Alice Babs",
+    "year": 1958,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "teddy-scholten-een-beetje",
+    "title": "Een beetje",
+    "artist": "Teddy Scholten",
+    "year": 1959,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "pearl-carr-teddy-johnson-sing-little-birdie",
+    "title": "Sing Little Birdie",
+    "artist": "Pearl Carr & Teddy Johnson",
+    "year": 1959,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "domenico-modugno-piove-ciao-ciao-bambina",
+    "title": "Piove (Ciao, ciao bambina)",
+    "artist": "Domenico Modugno",
+    "year": 1959,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "ferry-graf-der-k-und-k-kalypso-aus-wien",
+    "title": "Der K. und K. Kalypso aus Wien",
+    "artist": "Ferry Graf",
+    "year": 1959,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "jacqueline-boyer-tom-pillibi",
+    "title": "Tom Pillibi",
+    "artist": "Jacqueline Boyer",
+    "year": 1960,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "bryan-johnson-looking-high-high-high",
+    "title": "Looking High, High, High",
+    "artist": "Bryan Johnson",
+    "year": 1960,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "renato-rascel-romantica",
+    "title": "Romantica",
+    "artist": "Renato Rascel",
+    "year": 1960,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "nora-brockstedt-voi-voi",
+    "title": "Voi Voi",
+    "artist": "Nora Brockstedt",
+    "year": 1960,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "jean-claude-pascal-nous-les-amoureux",
+    "title": "Nous les amoureux",
+    "artist": "Jean-Claude Pascal",
+    "year": 1961,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "the-allisons-are-you-sure",
+    "title": "Are You Sure?",
+    "artist": "The Allisons",
+    "year": 1961,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "betty-curtis-al-di-la",
+    "title": "Al di là",
+    "artist": "Betty Curtis",
+    "year": 1961,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "conchita-bautista-estando-contigo",
+    "title": "Estando contigo",
+    "artist": "Conchita Bautista",
+    "year": 1961,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "isabelle-aubret-un-premier-amour",
+    "title": "Un premier amour",
+    "artist": "Isabelle Aubret",
+    "year": 1962,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "camillo-felgen-petit-bonhomme",
+    "title": "Petit bonhomme",
+    "artist": "Camillo Felgen",
+    "year": 1962,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "ronnie-carroll-ring-a-ding-girl",
+    "title": "Ring-A-Ding Girl",
+    "artist": "Ronnie Carroll",
+    "year": 1962,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "de-spelbrekers-katinka",
+    "title": "Katinka",
+    "artist": "De Spelbrekers",
+    "year": 1962,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "grethe-jorgen-ingmann-dansevise",
+    "title": "Dansevise",
+    "artist": "Grethe & Jørgen Ingmann",
+    "year": 1963,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "esther-ofarim-t-en-va-pas",
+    "title": "T'en va pas",
+    "artist": "Esther Ofarim",
+    "year": 1963,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "emilio-pericoli-uno-per-tutte",
+    "title": "Uno per tutte",
+    "artist": "Emilio Pericoli",
+    "year": 1963,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "ronnie-carroll-say-wonderful-things",
+    "title": "Say Wonderful Things",
+    "artist": "Ronnie Carroll",
+    "year": 1963,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "alain-barriere-elle-etait-si-jolie",
+    "title": "Elle était si jolie",
+    "artist": "Alain Barrière",
+    "year": 1963,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "francoise-hardy-l-amour-s-en-va",
+    "title": "L'amour s'en va",
+    "artist": "Françoise Hardy",
+    "year": 1963,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "carmela-corren-vielleicht-geschieht-ein-wunder",
+    "title": "Vielleicht geschieht ein Wunder",
+    "artist": "Carmela Corren",
+    "year": 1963,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "gigliola-cinquetti-non-ho-l-eta",
+    "title": "Non ho l'età",
+    "artist": "Gigliola Cinquetti",
+    "year": 1964,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "matt-monro-i-love-the-little-things",
+    "title": "I Love the Little Things",
+    "artist": "Matt Monro",
+    "year": 1964,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "romuald-ou-sont-elles-passees",
+    "title": "Où sont-elles passées",
+    "artist": "Romuald",
+    "year": 1964,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "hugues-aufray-des-que-le-printemps-revient",
+    "title": "Dès que le printemps revient",
+    "artist": "Hugues Aufray",
+    "year": 1964,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "france-gall-poupee-de-cire-poupee-de-son",
+    "title": "Poupée de cire, poupée de son",
+    "artist": "France Gall",
+    "year": 1965,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "kathy-kirby-i-belong",
+    "title": "I Belong",
+    "artist": "Kathy Kirby",
+    "year": 1965,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "guy-mardel-n-avoue-jamais",
+    "title": "N'avoue jamais",
+    "artist": "Guy Mardel",
+    "year": 1965,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "bobby-solo-se-piangi-se-ridi",
+    "title": "Se piangi, se ridi",
+    "artist": "Bobby Solo",
+    "year": 1965,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "lill-lindfors-svante-thuresson-nygammal-vals",
+    "title": "Nygammal vals",
+    "artist": "Lill Lindfors & Svante Thuresson",
+    "year": 1966,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "domenico-modugno-dio-come-ti-amo",
+    "title": "Dio, come ti amo",
+    "artist": "Domenico Modugno",
+    "year": 1966,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "raphael-yo-soy-aquel",
+    "title": "Yo soy aquél",
+    "artist": "Raphael",
+    "year": 1966,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "kenneth-mckellar-a-man-without-love",
+    "title": "A Man Without Love",
+    "artist": "Kenneth McKellar",
+    "year": 1966,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sean-dunphy-if-i-could-choose",
+    "title": "If I Could Choose",
+    "artist": "Sean Dunphy",
+    "year": 1967,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "vicky-leandros-l-amour-est-bleu",
+    "title": "L'amour est bleu",
+    "artist": "Vicky Leandros",
+    "year": 1967,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "raphael-hablemos-del-amor",
+    "title": "Hablemos del amor",
+    "artist": "Raphael",
+    "year": 1967,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "peter-horten-warum-es-hunderttausend-sterne-gibt",
+    "title": "Warum es hunderttausend Sterne gibt",
+    "artist": "Peter Horten",
+    "year": 1967,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "eduardo-nascimento-o-vento-mudou",
+    "title": "O vento mudou",
+    "artist": "Eduardo Nascimento",
+    "year": 1967,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "massiel-la-la-la",
+    "title": "La, la, la",
+    "artist": "Massiel",
+    "year": 1968,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "karel-gott-tausend-fenster",
+    "title": "Tausend Fenster",
+    "artist": "Karel Gott",
+    "year": 1968,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "claes-goeran-hederstroem-det-boerjar-verka-kaerlek-banne-mej",
+    "title": "Det börjar verka kärlek, banne mej",
+    "artist": "Claes-Göran Hederström",
+    "year": 1968,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sergio-endrigo-marianne",
+    "title": "Marianne",
+    "artist": "Sergio Endrigo",
+    "year": 1968,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "salome-vivo-cantando",
+    "title": "Vivo cantando",
+    "artist": "Salomé",
+    "year": 1969,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "lulu-boom-bang-a-bang",
+    "title": "Boom Bang-a-Bang",
+    "artist": "Lulu",
+    "year": 1969,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "lenny-kuhr-de-troubadour",
+    "title": "De troubadour",
+    "artist": "Lenny Kuhr",
+    "year": 1969,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "frida-boccara-un-jour-un-enfant",
+    "title": "Un jour, un enfant",
+    "artist": "Frida Boccara",
+    "year": 1969,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "paola-bonjour-bonjour",
+    "title": "Bonjour, bonjour",
+    "artist": "Paola",
+    "year": 1969,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "simone-de-oliveira-desfolhada-portuguesa",
+    "title": "Desfolhada portuguesa",
+    "artist": "Simone de Oliveira",
+    "year": 1969,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "tommy-koerberg-judy-min-vaen",
+    "title": "Judy, min vän",
+    "artist": "Tommy Körberg",
+    "year": 1969,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "dana-all-kinds-of-everything",
+    "title": "All Kinds of Everything",
+    "artist": "Dana",
+    "year": 1970,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "mary-hopkin-knock-knock-who-s-there",
+    "title": "Knock, Knock Who's There?",
+    "artist": "Mary Hopkin",
+    "year": 1970,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "julio-iglesias-gwendolyne",
+    "title": "Gwendolyne",
+    "artist": "Julio Iglesias",
+    "year": 1970,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "gianni-morandi-occhi-di-ragazza",
+    "title": "Occhi di ragazza",
+    "artist": "Gianni Morandi",
+    "year": 1970,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "hearts-of-soul-waterman",
+    "title": "Waterman",
+    "artist": "Hearts of Soul",
+    "year": 1970,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "severine-un-banc-un-arbre-une-rue",
+    "title": "Un banc, un arbre, une rue",
+    "artist": "Séverine",
+    "year": 1971,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "karina-en-un-mundo-nuevo",
+    "title": "En un mundo nuevo",
+    "artist": "Karina",
+    "year": 1971,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "clodagh-rodgers-jack-in-the-box",
+    "title": "Jack in the Box",
+    "artist": "Clodagh Rodgers",
+    "year": 1971,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "marianne-mendt-musik",
+    "title": "Musik",
+    "artist": "Marianne Mendt",
+    "year": 1971,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "tonicha-menina-do-alto-da-serra",
+    "title": "Menina do alto da serra",
+    "artist": "Tonicha",
+    "year": 1971,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "vicky-leandros-apres-toi",
+    "title": "Après toi",
+    "artist": "Vicky Leandros",
+    "year": 1972,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "the-new-seekers-beg-steal-or-borrow",
+    "title": "Beg, Steal or Borrow",
+    "artist": "The New Seekers",
+    "year": 1972,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sandra-andres-als-het-om-de-liefde-gaat",
+    "title": "Als het om de liefde gaat",
+    "artist": "Sandra & Andres",
+    "year": 1972,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "milestones-falter-im-wind",
+    "title": "Falter im Wind",
+    "artist": "Milestones",
+    "year": 1972,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "nicola-di-bari-i-giorni-dell-arcobaleno",
+    "title": "I giorni dell'arcobaleno",
+    "artist": "Nicola Di Bari",
+    "year": 1972,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "anne-marie-david-tu-te-reconnaitras",
+    "title": "Tu te reconnaîtras",
+    "artist": "Anne-Marie David",
+    "year": 1973,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "mocedades-eres-tu",
+    "title": "Eres tú",
+    "artist": "Mocedades",
+    "year": 1973,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "cliff-richard-power-to-all-our-friends",
+    "title": "Power to All Our Friends",
+    "artist": "Cliff Richard",
+    "year": 1973,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "ilanit-ey-sham",
+    "title": "Ey Sham",
+    "artist": "Ilanit",
+    "year": 1973,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "marion-rung-tom-tom-tom",
+    "title": "Tom Tom Tom",
+    "artist": "Marion Rung",
+    "year": 1973,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "gigliola-cinquetti-si",
+    "title": "Sì",
+    "artist": "Gigliola Cinquetti",
+    "year": 1974,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "mouth-macneal-i-see-a-star",
+    "title": "I See a Star",
+    "artist": "Mouth & MacNeal",
+    "year": 1974,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "olivia-newton-john-long-live-love",
+    "title": "Long Live Love",
+    "artist": "Olivia Newton-John",
+    "year": 1974,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "paulo-de-carvalho-e-depois-do-adeus",
+    "title": "E depois do adeus",
+    "artist": "Paulo de Carvalho",
+    "year": 1974,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "peret-canta-y-se-feliz",
+    "title": "Canta y sé feliz",
+    "artist": "Peret",
+    "year": 1974,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "teach-in-ding-a-dong",
+    "title": "Ding-a-Dong",
+    "artist": "Teach-In",
+    "year": 1975,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "the-shadows-let-me-be-the-one",
+    "title": "Let Me Be the One",
+    "artist": "The Shadows",
+    "year": 1975,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "wess-dori-ghezzi-era",
+    "title": "Era",
+    "artist": "Wess & Dori Ghezzi",
+    "year": 1975,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "nicole-rieu-et-bonjour-a-toi-l-artiste",
+    "title": "Et bonjour à toi l'artiste",
+    "artist": "Nicole Rieu",
+    "year": 1975,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "catherine-ferry-un-deux-trois",
+    "title": "Un, deux, trois",
+    "artist": "Catherine Ferry",
+    "year": 1976,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "peter-sue-marc-djambo-djambo",
+    "title": "Djambo, Djambo",
+    "artist": "Peter, Sue & Marc",
+    "year": 1976,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "les-humphries-singers-sing-sang-song",
+    "title": "Sing Sang Song",
+    "artist": "Les Humphries Singers",
+    "year": 1976,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "al-bano-romina-power-we-ll-live-it-all-again",
+    "title": "We'll Live It All Again",
+    "artist": "Al Bano & Romina Power",
+    "year": 1976,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "marie-myriam-l-oiseau-et-l-enfant",
+    "title": "L'oiseau et l'enfant",
+    "artist": "Marie Myriam",
+    "year": 1977,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "lynsey-de-paul-mike-moran-rock-bottom",
+    "title": "Rock Bottom",
+    "artist": "Lynsey de Paul & Mike Moran",
+    "year": 1977,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "silver-convention-telegram",
+    "title": "Telegram",
+    "artist": "Silver Convention",
+    "year": 1977,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "schmetterlinge-boom-boom-boomerang",
+    "title": "Boom Boom Boomerang",
+    "artist": "Schmetterlinge",
+    "year": 1977,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "mia-martini-libera",
+    "title": "Libera",
+    "artist": "Mia Martini",
+    "year": 1977,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "pepe-lienhard-band-swiss-lady",
+    "title": "Swiss Lady",
+    "artist": "Pepe Lienhard Band",
+    "year": 1977,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "izhar-cohen-the-alphabeta-a-ba-ni-bi",
+    "title": "A-Ba-Ni-Bi",
+    "artist": "Izhar Cohen & The Alphabeta",
+    "year": 1978,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "jean-vallee-l-amour-ca-fait-chanter-la-vie",
+    "title": "L'amour ça fait chanter la vie",
+    "artist": "Jean Vallée",
+    "year": 1978,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "baccara-parlez-vous-francais",
+    "title": "Parlez-vous français?",
+    "artist": "Baccara",
+    "year": 1978,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "jahn-teigen-mil-etter-mil",
+    "title": "Mil etter mil",
+    "artist": "Jahn Teigen",
+    "year": 1978,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "springtime-mrs-caroline-robinson",
+    "title": "Mrs. Caroline Robinson",
+    "artist": "Springtime",
+    "year": 1978,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "milk-and-honey-hallelujah",
+    "title": "Hallelujah",
+    "artist": "Milk and Honey",
+    "year": 1979,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "betty-missiego-su-cancion",
+    "title": "Su canción",
+    "artist": "Betty Missiego",
+    "year": 1979,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "christina-simon-heute-in-jerusalem",
+    "title": "Heute in Jerusalem",
+    "artist": "Christina Simon",
+    "year": 1979,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "tommy-seebach-disco-tango",
+    "title": "Disco Tango",
+    "artist": "Tommy Seebach",
+    "year": 1979,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "peter-sue-marc-troedler-co",
+    "title": "Trödler & Co",
+    "artist": "Peter, Sue & Marc",
+    "year": 1979,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "paola-cinema",
+    "title": "Cinéma",
+    "artist": "Paola",
+    "year": 1980,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "blue-danube-du-bist-musik",
+    "title": "Du bist Musik",
+    "artist": "Blue Danube",
+    "year": 1980,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "telex-euro-vision",
+    "title": "Euro-Vision",
+    "artist": "Telex",
+    "year": 1980,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "maggie-macneal-amsterdam",
+    "title": "Amsterdam",
+    "artist": "Maggie MacNeal",
+    "year": 1980,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "peter-sue-marc-io-senza-te",
+    "title": "Io senza te",
+    "artist": "Peter, Sue & Marc",
+    "year": 1981,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "bjoern-skifs-fangad-i-en-droem",
+    "title": "Fångad i en dröm",
+    "artist": "Björn Skifs",
+    "year": 1981,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "carlos-paiao-playback",
+    "title": "Playback",
+    "artist": "Carlos Paião",
+    "year": 1981,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "marty-brem-wenn-du-da-bist",
+    "title": "Wenn du da bist",
+    "artist": "Marty Brem",
+    "year": 1981,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "avi-toledano-hora",
+    "title": "Hora",
+    "artist": "Avi Toledano",
+    "year": 1982,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "arlette-zola-amour-on-t-aime",
+    "title": "Amour on t'aime",
+    "artist": "Arlette Zola",
+    "year": 1982,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "mess-sonntag",
+    "title": "Sonntag",
+    "artist": "Mess",
+    "year": 1982,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "bardo-one-step-further",
+    "title": "One Step Further",
+    "artist": "Bardo",
+    "year": 1982,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "doce-bem-bom",
+    "title": "Bem bom",
+    "artist": "Doce",
+    "year": 1982,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "corinne-hermes-si-la-vie-est-cadeau",
+    "title": "Si la vie est cadeau",
+    "artist": "Corinne Hermès",
+    "year": 1983,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "ofra-haza-chai",
+    "title": "Chai",
+    "artist": "Ofra Haza",
+    "year": 1983,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "carola-fraemling",
+    "title": "Främling",
+    "artist": "Carola",
+    "year": 1983,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "danijel-dzuli",
+    "title": "Džuli",
+    "artist": "Danijel",
+    "year": 1983,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "westend-hurricane",
+    "title": "Hurricane",
+    "artist": "Westend",
+    "year": 1983,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "pas-de-deux-rendez-vous",
+    "title": "Rendez-vous",
+    "artist": "Pas de Deux",
+    "year": 1983,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "herreys-diggi-loo-diggi-ley",
+    "title": "Diggi-Loo Diggi-Ley",
+    "artist": "Herreys",
+    "year": 1984,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "linda-martin-terminal-3",
+    "title": "Terminal 3",
+    "artist": "Linda Martin",
+    "year": 1984,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "bravo-lady-lady",
+    "title": "Lady, Lady",
+    "artist": "Bravo",
+    "year": 1984,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "alice-franco-battiato-i-treni-di-tozeur",
+    "title": "I treni di Tozeur",
+    "artist": "Alice & Franco Battiato",
+    "year": 1984,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "hot-eyes-det-lige-det",
+    "title": "Det' lige det",
+    "artist": "Hot Eyes",
+    "year": 1984,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "anita-einfach-weg",
+    "title": "Einfach weg",
+    "artist": "Anita",
+    "year": 1984,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "bobbysocks-la-det-swinge",
+    "title": "La det swinge",
+    "artist": "Bobbysocks!",
+    "year": 1985,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "kikki-danielsson-bra-vibrationer",
+    "title": "Bra vibrationer",
+    "artist": "Kikki Danielsson",
+    "year": 1985,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "al-bano-romina-power-magic-oh-magic",
+    "title": "Magic, Oh Magic",
+    "artist": "Al Bano & Romina Power",
+    "year": 1985,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "gary-lux-kinder-dieser-welt",
+    "title": "Kinder dieser Welt",
+    "artist": "Gary Lux",
+    "year": 1985,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "vikki-love-is",
+    "title": "Love Is",
+    "artist": "Vikki",
+    "year": 1985,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sandra-kim-j-aime-la-vie",
+    "title": "J'aime la vie",
+    "artist": "Sandra Kim",
+    "year": 1986,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "daniela-simons-pas-pour-moi",
+    "title": "Pas pour moi",
+    "artist": "Daniela Simons",
+    "year": 1986,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "timna-brauer-die-zeit-ist-einsam",
+    "title": "Die Zeit ist einsam",
+    "artist": "Timna Brauer",
+    "year": 1986,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "icy-gledibankinn",
+    "title": "Gleðibankinn",
+    "artist": "ICY",
+    "year": 1986,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "johnny-logan-hold-me-now",
+    "title": "Hold Me Now",
+    "artist": "Johnny Logan",
+    "year": 1987,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "umberto-tozzi-raf-gente-di-mare",
+    "title": "Gente di mare",
+    "artist": "Umberto Tozzi & Raf",
+    "year": 1987,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "novi-fosili-ja-sam-za-ples",
+    "title": "Ja sam za ples",
+    "artist": "Novi fosili",
+    "year": 1987,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "gary-lux-nur-noch-gefuehl",
+    "title": "Nur noch Gefühl",
+    "artist": "Gary Lux",
+    "year": 1987,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "datner-kushnir-shir-habatlanim",
+    "title": "Shir Habatlanim",
+    "artist": "Datner & Kushnir",
+    "year": 1987,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "celine-dion-ne-partez-pas-sans-moi",
+    "title": "Ne partez pas sans moi",
+    "artist": "Céline Dion",
+    "year": 1988,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "scott-fitzgerald-go",
+    "title": "Go",
+    "artist": "Scott Fitzgerald",
+    "year": 1988,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "lara-fabian-croire",
+    "title": "Croire",
+    "artist": "Lara Fabian",
+    "year": 1988,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "tommy-koerberg-stad-i-ljus",
+    "title": "Stad i ljus",
+    "artist": "Tommy Körberg",
+    "year": 1988,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "riva-rock-me",
+    "title": "Rock Me",
+    "artist": "Riva",
+    "year": 1989,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "birthe-kjaer-vi-maler-byen-rod",
+    "title": "Vi maler byen rød",
+    "artist": "Birthe Kjær",
+    "year": 1989,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "tommy-nilsson-en-dag",
+    "title": "En dag",
+    "artist": "Tommy Nilsson",
+    "year": 1989,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "nina-nacida-para-amar",
+    "title": "Nacida para amar",
+    "artist": "Nina",
+    "year": 1989,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "toto-cutugno-insieme-1992",
+    "title": "Insieme: 1992",
+    "artist": "Toto Cutugno",
+    "year": 1990,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "joelle-ursull-white-and-black-blues",
+    "title": "White and Black Blues",
+    "artist": "Joëlle Ursull",
+    "year": 1990,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "azucar-moreno-bandido",
+    "title": "Bandido",
+    "artist": "Azúcar Moreno",
+    "year": 1990,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "tajci-hajde-da-ludujemo",
+    "title": "Hajde da ludujemo",
+    "artist": "Tajči",
+    "year": 1990,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "simone-keine-mauern-mehr",
+    "title": "Keine Mauern mehr",
+    "artist": "Simone",
+    "year": 1990,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "emma-give-a-little-love-back-to-the-world",
+    "title": "Give a Little Love Back to the World",
+    "artist": "Emma",
+    "year": 1990,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "carola-fangad-av-en-stormvind",
+    "title": "Fångad av en stormvind",
+    "artist": "Carola",
+    "year": 1991,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "amina-c-est-le-dernier-qui-a-parle-qui-a-raison",
+    "title": "C'est le dernier qui a parlé qui a raison",
+    "artist": "Amina",
+    "year": 1991,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "duo-datz-kan",
+    "title": "Kan",
+    "artist": "Duo Datz",
+    "year": 1991,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sergio-dalma-bailar-pegados",
+    "title": "Bailar pegados",
+    "artist": "Sergio Dalma",
+    "year": 1991,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "linda-martin-why-me",
+    "title": "Why Me",
+    "artist": "Linda Martin",
+    "year": 1992,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "michael-ball-one-step-out-of-time",
+    "title": "One Step Out of Time",
+    "artist": "Michael Ball",
+    "year": 1992,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "mary-spiteri-little-child",
+    "title": "Little Child",
+    "artist": "Mary Spiteri",
+    "year": 1992,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "mia-martini-rapsodia",
+    "title": "Rapsodia",
+    "artist": "Mia Martini",
+    "year": 1992,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "tony-wegas-zusammen-geh-n",
+    "title": "Zusammen geh'n",
+    "artist": "Tony Wegas",
+    "year": 1992,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "niamh-kavanagh-in-your-eyes",
+    "title": "In Your Eyes",
+    "artist": "Niamh Kavanagh",
+    "year": 1993,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sonia-better-the-devil-you-know",
+    "title": "Better the Devil You Know",
+    "artist": "Sonia",
+    "year": 1993,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "patrick-fiori-mama-corsica",
+    "title": "Mama Corsica",
+    "artist": "Patrick Fiori",
+    "year": 1993,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "ruth-jacott-vrede",
+    "title": "Vrede",
+    "artist": "Ruth Jacott",
+    "year": 1993,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "muenchener-freiheit-viel-zu-weit",
+    "title": "Viel zu weit",
+    "artist": "Münchener Freiheit",
+    "year": 1993,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "arvingarna-eloise",
+    "title": "Eloise",
+    "artist": "Arvingarna",
+    "year": 1993,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "paul-harrington-charlie-mcgettigan-rock-n-roll-kids",
+    "title": "Rock 'n' Roll Kids",
+    "artist": "Paul Harrington & Charlie McGettigan",
+    "year": 1994,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "edyta-gorniak-to-nie-ja",
+    "title": "To nie ja!",
+    "artist": "Edyta Górniak",
+    "year": 1994,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "mekado-wir-geben-ne-party",
+    "title": "Wir geben 'ne Party",
+    "artist": "Mekado",
+    "year": 1994,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "friderika-bayer-kinek-mondjam-el-vetkeimet",
+    "title": "Kinek mondjam el vétkeimet?",
+    "artist": "Friderika Bayer",
+    "year": 1994,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "petra-frey-fuer-den-frieden-der-welt",
+    "title": "Für den Frieden der Welt",
+    "artist": "Petra Frey",
+    "year": 1994,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "frances-ruffelle-we-will-be-free-lonely-symphony",
+    "title": "We Will Be Free (Lonely Symphony)",
+    "artist": "Frances Ruffelle",
+    "year": 1994,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "secret-garden-nocturne",
+    "title": "Nocturne",
+    "artist": "Secret Garden",
+    "year": 1995,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "anabel-conde-vuelve-conmigo",
+    "title": "Vuelve conmigo",
+    "artist": "Anabel Conde",
+    "year": 1995,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "love-city-groove-love-city-groove",
+    "title": "Love City Groove",
+    "artist": "Love City Groove",
+    "year": 1995,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "stella-jones-die-welt-dreht-sich-verkehrt",
+    "title": "Die Welt dreht sich verkehrt",
+    "artist": "Stella Jones",
+    "year": 1995,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "magdalena-panczak-tony-cetinski-nostalgija",
+    "title": "Nostalgija",
+    "artist": "Magdalena Pańczak & Tony Cetinski",
+    "year": 1995,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "jan-johansen-se-pa-mig",
+    "title": "Se på mig",
+    "artist": "Jan Johansen",
+    "year": 1995,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "eimear-quinn-the-voice",
+    "title": "The Voice",
+    "artist": "Eimear Quinn",
+    "year": 1996,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "gina-g-ooh-aah-just-a-little-bit",
+    "title": "Ooh Aah... Just a Little Bit",
+    "artist": "Gina G",
+    "year": 1996,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "elisabeth-andreassen-i-evighet",
+    "title": "I evighet",
+    "artist": "Elisabeth Andreassen",
+    "year": 1996,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "one-more-time-den-vilda",
+    "title": "Den vilda",
+    "artist": "One More Time",
+    "year": 1996,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "george-nussbaumer-weil-s-dr-guat-got",
+    "title": "Weil's dr guat got",
+    "artist": "George Nussbaumer",
+    "year": 1996,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "katrina-and-the-waves-love-shine-a-light",
+    "title": "Love Shine a Light",
+    "artist": "Katrina and the Waves",
+    "year": 1997,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "jalisse-fiumi-di-parole",
+    "title": "Fiumi di parole",
+    "artist": "Jalisse",
+    "year": 1997,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "bettina-soriat-one-step",
+    "title": "One Step",
+    "artist": "Bettina Soriat",
+    "year": 1997,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sebnem-paker-grup-etnik-dinle",
+    "title": "Dinle",
+    "artist": "Şebnem Paker & Grup Etnik",
+    "year": 1997,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "pall-oskar-minn-hinsti-dans",
+    "title": "Minn hinsti dans",
+    "artist": "Páll Óskar",
+    "year": 1997,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "marc-roberts-mysterious-woman",
+    "title": "Mysterious Woman",
+    "artist": "Marc Roberts",
+    "year": 1997,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "dana-international-diva",
+    "title": "Diva",
+    "artist": "Dana International",
+    "year": 1998,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "imaani-where-are-you",
+    "title": "Where Are You?",
+    "artist": "Imaani",
+    "year": 1998,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "chiara-the-one-that-i-love",
+    "title": "The One That I Love",
+    "artist": "Chiara",
+    "year": 1998,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "edsilia-rombley-hemel-en-aarde",
+    "title": "Hemel en aarde",
+    "artist": "Edsilia Rombley",
+    "year": 1998,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "danijela-neka-mi-ne-svane",
+    "title": "Neka mi ne svane",
+    "artist": "Danijela",
+    "year": 1998,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "charlotte-nilsson-take-me-to-your-heaven",
+    "title": "Take Me to Your Heaven",
+    "artist": "Charlotte Nilsson",
+    "year": 1999,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "selma-all-out-of-luck",
+    "title": "All Out of Luck",
+    "artist": "Selma",
+    "year": 1999,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "suerpriz-reise-nach-jerusalem-kudues-e-seyahat",
+    "title": "Reise nach Jerusalem – Kudüs'e seyahat",
+    "artist": "Sürpriz",
+    "year": 1999,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "doris-dragovic-marija-magdalena",
+    "title": "Marija Magdalena",
+    "artist": "Doris Dragović",
+    "year": 1999,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "bobbie-singer-reflection",
+    "title": "Reflection",
+    "artist": "Bobbie Singer",
+    "year": 1999,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "marlayne-one-good-reason",
+    "title": "One Good Reason",
+    "artist": "Marlayne",
+    "year": 1999,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "olsen-brothers-fly-on-the-wings-of-love",
+    "title": "Fly on the Wings of Love",
+    "artist": "Olsen Brothers",
+    "year": 2000,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "alsou-solo",
+    "title": "Solo",
+    "artist": "Alsou",
+    "year": 2000,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "brainstorm-my-star",
+    "title": "My Star",
+    "artist": "BrainStorm",
+    "year": 2000,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "stefan-raab-wadde-hadde-dudde-da",
+    "title": "Wadde hadde dudde da?",
+    "artist": "Stefan Raab",
+    "year": 2000,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "ines-once-in-a-lifetime",
+    "title": "Once in a Lifetime",
+    "artist": "Ines",
+    "year": 2000,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "tanel-padar-dave-benton-2xl-everybody",
+    "title": "Everybody",
+    "artist": "Tanel Padar, Dave Benton & 2XL",
+    "year": 2001,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "rollo-king-never-ever-let-you-go",
+    "title": "Never Ever Let You Go",
+    "artist": "Rollo & King",
+    "year": 2001,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "antique-die-for-you",
+    "title": "Die for You",
+    "artist": "Antique",
+    "year": 2001,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "natasha-st-pier-je-n-ai-que-mon-ame",
+    "title": "Je n'ai que mon âme",
+    "artist": "Natasha St-Pier",
+    "year": 2001,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "friends-listen-to-your-heartbeat",
+    "title": "Listen to Your Heartbeat",
+    "artist": "Friends",
+    "year": 2001,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "marie-n-i-wanna",
+    "title": "I Wanna",
+    "artist": "Marie N",
+    "year": 2002,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "ira-losco-7th-wonder",
+    "title": "7th Wonder",
+    "artist": "Ira Losco",
+    "year": 2002,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sahlene-runaway",
+    "title": "Runaway",
+    "artist": "Sahlene",
+    "year": 2002,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "afro-dite-never-let-it-go",
+    "title": "Never Let It Go",
+    "artist": "Afro-dite",
+    "year": 2002,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "rosa-lopez-europe-s-living-a-celebration",
+    "title": "Europe's Living a Celebration",
+    "artist": "Rosa López",
+    "year": 2002,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "corinna-may-i-can-t-live-without-music",
+    "title": "I Can't Live Without Music",
+    "artist": "Corinna May",
+    "year": 2002,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sertab-erener-everyway-that-i-can",
+    "title": "Everyway That I Can",
+    "artist": "Sertab Erener",
+    "year": 2003,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "urban-trad-sanomi",
+    "title": "Sanomi",
+    "artist": "Urban Trad",
+    "year": 2003,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "t-a-t-u-ne-ver-ne-boysia",
+    "title": "Ne ver', ne boysia",
+    "artist": "t.A.T.u.",
+    "year": 2003,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "lou-let-s-get-happy",
+    "title": "Let's Get Happy",
+    "artist": "Lou",
+    "year": 2003,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "ich-troje-keine-grenzen-zadnych-granic",
+    "title": "Keine Grenzen – Żadnych granic",
+    "artist": "Ich Troje",
+    "year": 2003,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "jemini-cry-baby",
+    "title": "Cry Baby",
+    "artist": "Jemini",
+    "year": 2003,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "ruslana-wild-dances",
+    "title": "Wild Dances",
+    "artist": "Ruslana",
+    "year": 2004,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "zeljko-joksimovic-ad-hoc-orchestra-lane-moje",
+    "title": "Lane moje",
+    "artist": "Željko Joksimović & Ad-Hoc Orchestra",
+    "year": 2004,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sakis-rouvas-shake-it",
+    "title": "Shake It",
+    "artist": "Sakis Rouvas",
+    "year": 2004,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "athena-for-real",
+    "title": "For Real",
+    "artist": "Athena",
+    "year": 2004,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "max-mutzke-can-t-wait-until-tonight",
+    "title": "Can't Wait Until Tonight",
+    "artist": "Max Mutzke",
+    "year": 2004,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "lena-philipsson-it-hurts",
+    "title": "It Hurts",
+    "artist": "Lena Philipsson",
+    "year": 2004,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "tie-break-du-bist",
+    "title": "Du bist",
+    "artist": "Tie Break",
+    "year": 2004,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "helena-paparizou-my-number-one",
+    "title": "My Number One",
+    "artist": "Helena Paparizou",
+    "year": 2005,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "chiara-angel",
+    "title": "Angel",
+    "artist": "Chiara",
+    "year": 2005,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "luminita-anghel-sistem-let-me-try",
+    "title": "Let Me Try",
+    "artist": "Luminița Anghel & Sistem",
+    "year": 2005,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "wig-wam-in-my-dreams",
+    "title": "In My Dreams",
+    "artist": "Wig Wam",
+    "year": 2005,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "zdob-si-zdub-boonika-bate-doba",
+    "title": "Boonika bate doba",
+    "artist": "Zdob și Zdub",
+    "year": 2005,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "vanilla-ninja-cool-vibes",
+    "title": "Cool Vibes",
+    "artist": "Vanilla Ninja",
+    "year": 2005,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "gracia-run-hide",
+    "title": "Run & Hide",
+    "artist": "Gracia",
+    "year": 2005,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "lordi-hard-rock-hallelujah",
+    "title": "Hard Rock Hallelujah",
+    "artist": "Lordi",
+    "year": 2006,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "dima-bilan-never-let-you-go",
+    "title": "Never Let You Go",
+    "artist": "Dima Bilan",
+    "year": 2006,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "hari-mata-hari-lejla",
+    "title": "Lejla",
+    "artist": "Hari Mata Hari",
+    "year": 2006,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "mihai-traistariu-tornero",
+    "title": "Tornero",
+    "artist": "Mihai Trăistariu",
+    "year": 2006,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "carola-invincible",
+    "title": "Invincible",
+    "artist": "Carola",
+    "year": 2006,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "lt-united-we-are-the-winners",
+    "title": "We Are the Winners",
+    "artist": "LT United",
+    "year": 2006,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "texas-lightning-no-no-never",
+    "title": "No No Never",
+    "artist": "Texas Lightning",
+    "year": 2006,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "las-ketchup-bloody-mary",
+    "title": "Bloody Mary",
+    "artist": "Las Ketchup",
+    "year": 2006,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "marija-serifovic-molitva",
+    "title": "Molitva",
+    "artist": "Marija Šerifović",
+    "year": 2007,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "verka-serduchka-dancing-lasha-tumbai",
+    "title": "Dancing Lasha Tumbai",
+    "artist": "Verka Serduchka",
+    "year": 2007,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "serebro-song-1",
+    "title": "Song #1",
+    "artist": "Serebro",
+    "year": 2007,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "kenan-dogulu-shake-it-up-sekerim",
+    "title": "Shake It Up Şekerim",
+    "artist": "Kenan Doğulu",
+    "year": 2007,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "eric-papilaya-get-a-life-get-alive",
+    "title": "Get a Life – Get Alive",
+    "artist": "Eric Papilaya",
+    "year": 2007,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "roger-cicero-frauen-regier-n-die-welt",
+    "title": "Frauen regier'n die Welt",
+    "artist": "Roger Cicero",
+    "year": 2007,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "scooch-flying-the-flag-for-you",
+    "title": "Flying the Flag (For You)",
+    "artist": "Scooch",
+    "year": 2007,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "the-ark-the-worrying-kind",
+    "title": "The Worrying Kind",
+    "artist": "The Ark",
+    "year": 2007,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "dj-bobo-vampires-are-alive",
+    "title": "Vampires Are Alive",
+    "artist": "DJ BoBo",
+    "year": 2007,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "dima-bilan-believe",
+    "title": "Believe",
+    "artist": "Dima Bilan",
+    "year": 2008,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "ani-lorak-shady-lady",
+    "title": "Shady Lady",
+    "artist": "Ani Lorak",
+    "year": 2008,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "kalomira-secret-combination",
+    "title": "Secret Combination",
+    "artist": "Kalomira",
+    "year": 2008,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sirusho-qele-qele",
+    "title": "Qélé, Qélé",
+    "artist": "Sirusho",
+    "year": 2008,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "no-angels-disappear",
+    "title": "Disappear",
+    "artist": "No Angels",
+    "year": 2008,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "charlotte-perrelli-hero",
+    "title": "Hero",
+    "artist": "Charlotte Perrelli",
+    "year": 2008,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "rodolfo-chikilicuatre-baila-el-chiki-chiki",
+    "title": "Baila el Chiki Chiki",
+    "artist": "Rodolfo Chikilicuatre",
+    "year": 2008,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "pirates-of-the-sea-wolves-of-the-sea",
+    "title": "Wolves of the Sea",
+    "artist": "Pirates of the Sea",
+    "year": 2008,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "alexander-rybak-fairytale",
+    "title": "Fairytale",
+    "artist": "Alexander Rybak",
+    "year": 2009,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "yohanna-is-it-true",
+    "title": "Is It True?",
+    "artist": "Yohanna",
+    "year": 2009,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "aysel-arash-always",
+    "title": "Always",
+    "artist": "AySel & Arash",
+    "year": 2009,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "hadise-duem-tek-tek",
+    "title": "Düm Tek Tek",
+    "artist": "Hadise",
+    "year": 2009,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "jade-ewen-it-s-my-time",
+    "title": "It's My Time",
+    "artist": "Jade Ewen",
+    "year": 2009,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "patricia-kaas-et-s-il-fallait-le-faire",
+    "title": "Et s'il fallait le faire",
+    "artist": "Patricia Kaas",
+    "year": 2009,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "malena-ernman-la-voix",
+    "title": "La voix",
+    "artist": "Malena Ernman",
+    "year": 2009,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "alex-swings-oscar-sings-miss-kiss-kiss-bang-bang",
+    "title": "Miss Kiss Kiss Bang Bang",
+    "artist": "Alex Swings Oscar Sings!",
+    "year": 2009,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "manga-we-could-be-the-same",
+    "title": "We Could Be the Same",
+    "artist": "maNga",
+    "year": 2010,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "paula-seling-ovi-playing-with-fire",
+    "title": "Playing with Fire",
+    "artist": "Paula Seling & Ovi",
+    "year": 2010,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "safura-drip-drop",
+    "title": "Drip Drop",
+    "artist": "Safura",
+    "year": 2010,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "tom-dice-me-and-my-guitar",
+    "title": "Me and My Guitar",
+    "artist": "Tom Dice",
+    "year": 2010,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sunstroke-project-olia-tira-run-away",
+    "title": "Run Away",
+    "artist": "SunStroke Project & Olia Tira",
+    "year": 2010,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "jessy-matador-allez-ola-ole",
+    "title": "Allez Ola Olé",
+    "artist": "Jessy Matador",
+    "year": 2010,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "giorgos-alkaios-friends-opa",
+    "title": "OPA",
+    "artist": "Giorgos Alkaios & Friends",
+    "year": 2010,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "hera-bjoerk-je-ne-sais-quoi",
+    "title": "Je ne sais quoi",
+    "artist": "Hera Björk",
+    "year": 2010,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "ell-nikki-running-scared",
+    "title": "Running Scared",
+    "artist": "Ell & Nikki",
+    "year": 2011,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "raphael-gualazzi-madness-of-love",
+    "title": "Madness of Love",
+    "artist": "Raphael Gualazzi",
+    "year": 2011,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "eric-saade-popular",
+    "title": "Popular",
+    "artist": "Eric Saade",
+    "year": 2011,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "lena-taken-by-a-stranger",
+    "title": "Taken by a Stranger",
+    "artist": "Lena",
+    "year": 2011,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "jedward-lipstick",
+    "title": "Lipstick",
+    "artist": "Jedward",
+    "year": 2011,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "blue-i-can",
+    "title": "I Can",
+    "artist": "Blue",
+    "year": 2011,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "kati-wolf-what-about-my-dreams",
+    "title": "What About My Dreams?",
+    "artist": "Kati Wolf",
+    "year": 2011,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "buranovskiye-babushki-party-for-everybody",
+    "title": "Party for Everybody",
+    "artist": "Buranovskiye Babushki",
+    "year": 2012,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "zeljko-joksimovic-nije-ljubav-stvar",
+    "title": "Nije ljubav stvar",
+    "artist": "Željko Joksimović",
+    "year": 2012,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "roman-lob-standing-still",
+    "title": "Standing Still",
+    "artist": "Roman Lob",
+    "year": 2012,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "engelbert-humperdinck-love-will-set-you-free",
+    "title": "Love Will Set You Free",
+    "artist": "Engelbert Humperdinck",
+    "year": 2012,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "mandinga-zaleilah",
+    "title": "Zaleilah",
+    "artist": "Mandinga",
+    "year": 2012,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "anggun-echo-you-and-i",
+    "title": "Echo (You and I)",
+    "artist": "Anggun",
+    "year": 2012,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "emmelie-de-forest-only-teardrops",
+    "title": "Only Teardrops",
+    "artist": "Emmelie de Forest",
+    "year": 2013,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "margaret-berger-i-feed-you-my-love",
+    "title": "I Feed You My Love",
+    "artist": "Margaret Berger",
+    "year": 2013,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "anouk-birds",
+    "title": "Birds",
+    "artist": "Anouk",
+    "year": 2013,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "cascada-glorious",
+    "title": "Glorious",
+    "artist": "Cascada",
+    "year": 2013,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "natalia-kelly-shine",
+    "title": "Shine",
+    "artist": "Natália Kelly",
+    "year": 2013,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "cezar-it-s-my-life",
+    "title": "It's My Life",
+    "artist": "Cezar",
+    "year": 2013,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "marco-mengoni-l-essenziale",
+    "title": "L'essenziale",
+    "artist": "Marco Mengoni",
+    "year": 2013,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "bonnie-tyler-believe-in-me",
+    "title": "Believe in Me",
+    "artist": "Bonnie Tyler",
+    "year": 2013,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "koza-mostra-feat-agathon-iakovidis-alcohol-is-free",
+    "title": "Alcohol Is Free",
+    "artist": "Koza Mostra feat. Agathon Iakovidis",
+    "year": 2013,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "krista-siegfrids-marry-me",
+    "title": "Marry Me",
+    "artist": "Krista Siegfrids",
+    "year": 2013,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "the-common-linnets-calm-after-the-storm",
+    "title": "Calm After the Storm",
+    "artist": "The Common Linnets",
+    "year": 2014,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sanna-nielsen-undo",
+    "title": "Undo",
+    "artist": "Sanna Nielsen",
+    "year": 2014,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "aram-mp3-not-alone",
+    "title": "Not Alone",
+    "artist": "Aram MP3",
+    "year": 2014,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "donatan-cleo-my-slowianie-we-are-slavic",
+    "title": "My Słowianie – We Are Slavic",
+    "artist": "Donatan & Cleo",
+    "year": 2014,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "elaiza-is-it-right",
+    "title": "Is It Right",
+    "artist": "Elaiza",
+    "year": 2014,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "ruth-lorenzo-dancing-in-the-rain",
+    "title": "Dancing in the Rain",
+    "artist": "Ruth Lorenzo",
+    "year": 2014,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "twin-twin-moustache",
+    "title": "Moustache",
+    "artist": "Twin Twin",
+    "year": 2014,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "basim-cliche-love-song",
+    "title": "Cliche Love Song",
+    "artist": "Basim",
+    "year": 2014,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "mans-zelmerloew-heroes",
+    "title": "Heroes",
+    "artist": "Måns Zelmerlöw",
+    "year": 2015,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "polina-gagarina-a-million-voices",
+    "title": "A Million Voices",
+    "artist": "Polina Gagarina",
+    "year": 2015,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "il-volo-grande-amore",
+    "title": "Grande amore",
+    "artist": "Il Volo",
+    "year": 2015,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "loic-nottet-rhythm-inside",
+    "title": "Rhythm Inside",
+    "artist": "Loïc Nottet",
+    "year": 2015,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "guy-sebastian-tonight-again",
+    "title": "Tonight Again",
+    "artist": "Guy Sebastian",
+    "year": 2015,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "nadav-guedj-golden-boy",
+    "title": "Golden Boy",
+    "artist": "Nadav Guedj",
+    "year": 2015,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "the-makemakes-i-am-yours",
+    "title": "I Am Yours",
+    "artist": "The Makemakes",
+    "year": 2015,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "ann-sophie-black-smoke",
+    "title": "Black Smoke",
+    "artist": "Ann Sophie",
+    "year": 2015,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "elina-born-stig-raesta-goodbye-to-yesterday",
+    "title": "Goodbye to Yesterday",
+    "artist": "Elina Born & Stig Rästa",
+    "year": 2015,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "jamala-1944",
+    "title": "1944",
+    "artist": "Jamala",
+    "year": 2016,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "dami-im-sound-of-silence",
+    "title": "Sound of Silence",
+    "artist": "Dami Im",
+    "year": 2016,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sergey-lazarev-you-are-the-only-one",
+    "title": "You Are the Only One",
+    "artist": "Sergey Lazarev",
+    "year": 2016,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "poli-genova-if-love-was-a-crime",
+    "title": "If Love Was a Crime",
+    "artist": "Poli Genova",
+    "year": 2016,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "frans-if-i-were-sorry",
+    "title": "If I Were Sorry",
+    "artist": "Frans",
+    "year": 2016,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "amir-j-ai-cherche",
+    "title": "J'ai cherché",
+    "artist": "Amir",
+    "year": 2016,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "jamie-lee-ghost",
+    "title": "Ghost",
+    "artist": "Jamie-Lee",
+    "year": 2016,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "michal-szpak-color-of-your-life",
+    "title": "Color of Your Life",
+    "artist": "Michał Szpak",
+    "year": 2016,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "douwe-bob-slow-down",
+    "title": "Slow Down",
+    "artist": "Douwe Bob",
+    "year": 2016,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "laura-tesoro-what-s-the-pressure",
+    "title": "What's the Pressure",
+    "artist": "Laura Tesoro",
+    "year": 2016,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "salvador-sobral-amar-pelos-dois",
+    "title": "Amar pelos dois",
+    "artist": "Salvador Sobral",
+    "year": 2017,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "kristian-kostov-beautiful-mess",
+    "title": "Beautiful Mess",
+    "artist": "Kristian Kostov",
+    "year": 2017,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sunstroke-project-hey-mamma",
+    "title": "Hey Mamma",
+    "artist": "SunStroke Project",
+    "year": 2017,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "blanche-city-lights",
+    "title": "City Lights",
+    "artist": "Blanche",
+    "year": 2017,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "robin-bengtsson-i-can-t-go-on",
+    "title": "I Can't Go On",
+    "artist": "Robin Bengtsson",
+    "year": 2017,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "francesco-gabbani-occidentali-s-karma",
+    "title": "Occidentali's Karma",
+    "artist": "Francesco Gabbani",
+    "year": 2017,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "nathan-trent-running-on-air",
+    "title": "Running on Air",
+    "artist": "Nathan Trent",
+    "year": 2017,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "levina-perfect-life",
+    "title": "Perfect Life",
+    "artist": "Levina",
+    "year": 2017,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "ilinca-feat-alex-florea-yodel-it",
+    "title": "Yodel It!",
+    "artist": "Ilinca feat. Alex Florea",
+    "year": 2017,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "joci-papai-origo",
+    "title": "Origo",
+    "artist": "Joci Pápai",
+    "year": 2017,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "netta-toy",
+    "title": "Toy",
+    "artist": "Netta",
+    "year": 2018,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "eleni-foureira-fuego",
+    "title": "Fuego",
+    "artist": "Eleni Foureira",
+    "year": 2018,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "michael-schulte-you-let-me-walk-alone",
+    "title": "You Let Me Walk Alone",
+    "artist": "Michael Schulte",
+    "year": 2018,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "ermal-meta-fabrizio-moro-non-mi-avete-fatto-niente",
+    "title": "Non mi avete fatto niente",
+    "artist": "Ermal Meta & Fabrizio Moro",
+    "year": 2018,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "mikolas-josef-lie-to-me",
+    "title": "Lie to Me",
+    "artist": "Mikolas Josef",
+    "year": 2018,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "benjamin-ingrosso-dance-you-off",
+    "title": "Dance You Off",
+    "artist": "Benjamin Ingrosso",
+    "year": 2018,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "alexander-rybak-that-s-how-you-write-a-song",
+    "title": "That's How You Write a Song",
+    "artist": "Alexander Rybak",
+    "year": 2018,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "duncan-laurence-arcade",
+    "title": "Arcade",
+    "artist": "Duncan Laurence",
+    "year": 2019,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "mahmood-soldi",
+    "title": "Soldi",
+    "artist": "Mahmood",
+    "year": 2019,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "luca-haenni-she-got-me",
+    "title": "She Got Me",
+    "artist": "Luca Hänni",
+    "year": 2019,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "keiino-spirit-in-the-sky",
+    "title": "Spirit in the Sky",
+    "artist": "KEiiNO",
+    "year": 2019,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "john-lundvik-too-late-for-love",
+    "title": "Too Late for Love",
+    "artist": "John Lundvik",
+    "year": 2019,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "hatari-hatrid-mun-sigra",
+    "title": "Hatrið mun sigra",
+    "artist": "Hatari",
+    "year": 2019,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "kate-miller-heidke-zero-gravity",
+    "title": "Zero Gravity",
+    "artist": "Kate Miller-Heidke",
+    "year": 2019,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "paenda-limits",
+    "title": "Limits",
+    "artist": "PÆNDA",
+    "year": 2019,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "s-sters-sister",
+    "title": "Sister",
+    "artist": "S!sters",
+    "year": 2019,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sergey-lazarev-scream",
+    "title": "Scream",
+    "artist": "Sergey Lazarev",
+    "year": 2019,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "dadi-freyr-think-about-things",
+    "title": "Think About Things",
+    "artist": "Daði Freyr",
+    "year": 2020,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "little-big-uno",
+    "title": "Uno",
+    "artist": "Little Big",
+    "year": 2020,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "diodato-fai-rumore",
+    "title": "Fai rumore",
+    "artist": "Diodato",
+    "year": 2020,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "vincent-bueno-alive",
+    "title": "Alive",
+    "artist": "Vincent Bueno",
+    "year": 2020,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "ben-dolic-violent-thing",
+    "title": "Violent Thing",
+    "artist": "Ben Dolic",
+    "year": 2020,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "gjon-s-tears-repondez-moi",
+    "title": "Répondez-moi",
+    "artist": "Gjon's Tears",
+    "year": 2020,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "the-roop-on-fire",
+    "title": "On Fire",
+    "artist": "The Roop",
+    "year": 2020,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "barbara-pravi-voila",
+    "title": "Voilà",
+    "artist": "Barbara Pravi",
+    "year": 2021,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "gjon-s-tears-tout-l-univers",
+    "title": "Tout l'univers",
+    "artist": "Gjon's Tears",
+    "year": 2021,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "dadi-og-gagnamagnid-10-years",
+    "title": "10 Years",
+    "artist": "Daði og Gagnamagnið",
+    "year": 2021,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "go-a-shum",
+    "title": "Shum",
+    "artist": "Go_A",
+    "year": 2021,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "blind-channel-dark-side",
+    "title": "Dark Side",
+    "artist": "Blind Channel",
+    "year": 2021,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "the-roop-discoteque",
+    "title": "Discoteque",
+    "artist": "The Roop",
+    "year": 2021,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "vincent-bueno-amen",
+    "title": "Amen",
+    "artist": "Vincent Bueno",
+    "year": 2021,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "jendrik-i-don-t-feel-hate",
+    "title": "I Don't Feel Hate",
+    "artist": "Jendrik",
+    "year": 2021,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "destiny-je-me-casse",
+    "title": "Je me casse",
+    "artist": "Destiny",
+    "year": 2021,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "kalush-orchestra-stefania",
+    "title": "Stefania",
+    "artist": "Kalush Orchestra",
+    "year": 2022,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sam-ryder-space-man",
+    "title": "Space Man",
+    "artist": "Sam Ryder",
+    "year": 2022,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "chanel-slomo",
+    "title": "SloMo",
+    "artist": "Chanel",
+    "year": 2022,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "cornelia-jakobs-hold-me-closer",
+    "title": "Hold Me Closer",
+    "artist": "Cornelia Jakobs",
+    "year": 2022,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "mahmood-blanco-brividi",
+    "title": "Brividi",
+    "artist": "Mahmood & Blanco",
+    "year": 2022,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "subwoolfer-give-that-wolf-a-banana",
+    "title": "Give That Wolf a Banana",
+    "artist": "Subwoolfer",
+    "year": 2022,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "lum-x-feat-pia-maria-halo",
+    "title": "Halo",
+    "artist": "LUM!X feat. Pia Maria",
+    "year": 2022,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "malik-harris-rockstars",
+    "title": "Rockstars",
+    "artist": "Malik Harris",
+    "year": 2022,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "rosa-linn-snap",
+    "title": "Snap",
+    "artist": "Rosa Linn",
+    "year": 2022,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "s10-de-diepte",
+    "title": "De diepte",
+    "artist": "S10",
+    "year": 2022,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "konstrakta-in-corpore-sano",
+    "title": "In corpore sano",
+    "artist": "Konstrakta",
+    "year": 2022,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "kaeaerijae-cha-cha-cha",
+    "title": "Cha Cha Cha",
+    "artist": "Käärijä",
+    "year": 2023,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "noa-kirel-unicorn",
+    "title": "Unicorn",
+    "artist": "Noa Kirel",
+    "year": 2023,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "marco-mengoni-due-vite",
+    "title": "Due vite",
+    "artist": "Marco Mengoni",
+    "year": 2023,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "alessandra-queen-of-kings",
+    "title": "Queen of Kings",
+    "artist": "Alessandra",
+    "year": 2023,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "gustaph-because-of-you",
+    "title": "Because of You",
+    "artist": "Gustaph",
+    "year": 2023,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "lord-of-the-lost-blood-glitter",
+    "title": "Blood & Glitter",
+    "artist": "Lord of the Lost",
+    "year": 2023,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "la-zarra-evidemment",
+    "title": "Évidemment",
+    "artist": "La Zarra",
+    "year": 2023,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "joker-out-carpe-diem",
+    "title": "Carpe Diem",
+    "artist": "Joker Out",
+    "year": 2023,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "nemo-the-code",
+    "title": "The Code",
+    "artist": "Nemo",
+    "year": 2024,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "baby-lasagna-rim-tim-tagi-dim",
+    "title": "Rim Tim Tagi Dim",
+    "artist": "Baby Lasagna",
+    "year": 2024,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "alyona-alyona-jerry-heil-teresa-maria",
+    "title": "Teresa & Maria",
+    "artist": "alyona alyona & Jerry Heil",
+    "year": 2024,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "eden-golan-hurricane",
+    "title": "Hurricane",
+    "artist": "Eden Golan",
+    "year": 2024,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "bambie-thug-doomsday-blue",
+    "title": "Doomsday Blue",
+    "artist": "Bambie Thug",
+    "year": 2024,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "angelina-mango-la-noia",
+    "title": "La noia",
+    "artist": "Angelina Mango",
+    "year": 2024,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "joost-europapa",
+    "title": "Europapa",
+    "artist": "Joost",
+    "year": 2024,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "isaak-always-on-the-run",
+    "title": "Always on the Run",
+    "artist": "Isaak",
+    "year": 2024,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "marcus-martinus-unforgettable",
+    "title": "Unforgettable",
+    "artist": "Marcus & Martinus",
+    "year": 2024,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "slimane-mon-amour",
+    "title": "Mon amour",
+    "artist": "Slimane",
+    "year": 2024,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "yuval-raphael-new-day-will-rise",
+    "title": "New Day Will Rise",
+    "artist": "Yuval Raphael",
+    "year": 2025,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "tommy-cash-espresso-macchiato",
+    "title": "Espresso Macchiato",
+    "artist": "Tommy Cash",
+    "year": 2025,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "kaj-bara-bada-bastu",
+    "title": "Bara bada bastu",
+    "artist": "KAJ",
+    "year": 2025,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "lucio-corsi-volevo-essere-un-duro",
+    "title": "Volevo essere un duro",
+    "artist": "Lucio Corsi",
+    "year": 2025,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "shkodra-elektronike-zjerm",
+    "title": "Zjerm",
+    "artist": "Shkodra Elektronike",
+    "year": 2025,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "claude-c-est-la-vie",
+    "title": "C'est la vie",
+    "artist": "Claude",
+    "year": 2025,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "abor-tynna-baller",
+    "title": "Baller",
+    "artist": "Abor & Tynna",
+    "year": 2025,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "erika-vikman-ich-komme",
+    "title": "Ich komme",
+    "artist": "Erika Vikman",
+    "year": 2025,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "zoe-me-voyage",
+    "title": "Voyage",
+    "artist": "Zoë Më",
+    "year": 2025,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "noam-bettan-michelle",
+    "title": "Michelle",
+    "artist": "Noam Bettan",
+    "year": 2026,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "delta-goodrem-eclipse",
+    "title": "Eclipse",
+    "artist": "Delta Goodrem",
+    "year": 2026,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "cosmo-tanzschein",
+    "title": "Tanzschein",
+    "artist": "COSMÓ",
+    "year": 2026,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sarah-engels-fire",
+    "title": "Fire",
+    "artist": "Sarah Engels",
+    "year": 2026,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "alexandra-capitanescu-choke-me",
+    "title": "Choke Me",
+    "artist": "Alexandra Căpitănescu",
+    "year": 2026,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "sal-da-vinci-per-sempre-si",
+    "title": "Per sempre sì",
+    "artist": "Sal Da Vinci",
+    "year": 2026,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "linda-lampenius-pete-parkkonen-liekinheitin",
+    "title": "Liekinheitin",
+    "artist": "Linda Lampenius & Pete Parkkonen",
+    "year": 2026,
+    "genre": "Songcontest"
+  },
+  {
+    "id": "look-mum-no-computer-eins-zwei-drei",
+    "title": "Eins, Zwei, Drei",
+    "artist": "Look Mum No Computer",
+    "year": 2026,
+    "genre": "Songcontest"
   }
 ]

@@ -12,8 +12,10 @@ export interface SongFilter {
 
 export const decadeOf = (year: number): number => Math.floor(year / 10) * 10;
 
+const genresOf = (song: Song): string[] => [song.genre, ...(song.moreGenres ?? [])];
+
 export function listGenres(songs: Song[]): string[] {
-  return [...new Set(songs.map((s) => s.genre))].sort((a, b) => a.localeCompare(b, 'de'));
+  return [...new Set(songs.flatMap(genresOf))].sort((a, b) => a.localeCompare(b, 'de'));
 }
 
 export function listDecades(songs: Song[]): number[] {
@@ -23,7 +25,7 @@ export function listDecades(songs: Song[]): number[] {
 export function filterSongs(songs: Song[], filter: SongFilter): Song[] {
   return songs.filter(
     (s) =>
-      (filter.genres.length === 0 || filter.genres.includes(s.genre)) &&
+      (filter.genres.length === 0 || genresOf(s).some((g) => filter.genres.includes(g))) &&
       (filter.decades.length === 0 || filter.decades.includes(decadeOf(s.year))),
   );
 }

@@ -9,8 +9,15 @@ describe('songs.json', () => {
 
   it('has only the known genres, spread over several decades', () => {
     expect(allSongs.length).toBeGreaterThan(1000);
-    expect(listGenres(allSongs)).toEqual(['Austropop', 'Pop', 'Rock', 'Schlager']);
+    expect(listGenres(allSongs)).toEqual(['Austropop', 'Pop', 'Rock', 'Schlager', 'Songcontest']);
     expect(listDecades(allSongs).length).toBeGreaterThanOrEqual(6);
+  });
+
+  it('has 500 Eurovision songs covering every contest year', () => {
+    const esc = filterSongs(allSongs, { genres: ['Songcontest'], decades: [] });
+    expect(esc).toHaveLength(500);
+    const years = new Set(esc.map((s) => s.year));
+    for (let year = 1956; year <= 2026; year++) expect(years).toContain(year);
   });
 
   it('has no song twice (same title and artist)', () => {
@@ -28,8 +35,9 @@ describe('validateSongs', () => {
     const problems = validateSongs([
       { id: 'a', title: 'T', artist: 'A', year: 1800, genre: 'Pop' },
       { id: 'a', title: '', artist: 'A', year: 2000, genre: 'Pop', spotifyUri: 'nope' },
+      { id: 'b', title: 'T', artist: 'A', year: 2000, genre: 'Pop', moreGenres: ['Pop'] },
     ]);
-    expect(problems).toHaveLength(4);
+    expect(problems).toHaveLength(5);
   });
 });
 
@@ -39,6 +47,14 @@ describe('pool', () => {
     expect(result.length).toBeGreaterThan(0);
     expect(result.every((s) => s.genre === 'Rock' && s.year >= 1980 && s.year < 1990)).toBe(true);
     expect(filterSongs(allSongs, { genres: [], decades: [] })).toHaveLength(allSongs.length);
+  });
+
+  it('finds a song under its additional genres, but only once', () => {
+    const song = { id: 'a', title: 'T', artist: 'A', year: 1974, genre: 'Pop', moreGenres: ['X'] };
+    expect(listGenres([song])).toEqual(['Pop', 'X']);
+    for (const genres of [['Pop'], ['X'], ['Pop', 'X']])
+      expect(filterSongs([song], { genres, decades: [] })).toEqual([song]);
+    expect(filterSongs([song], { genres: ['Rock'], decades: [] })).toEqual([]);
   });
 
   it('shuffles without losing items', () => {
