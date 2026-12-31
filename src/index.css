@@ -9,6 +9,8 @@
   --accent: #ffd166;
   --team-0: #ff7a6b;
   --team-1: #4fd1c5;
+  --team-2: #6aa8ff;
+  --team-3: #f58be0;
   --good: #6ee7a0;
   --bad: #ff8f8f;
   --spotify: #1ed760;
@@ -20,6 +22,20 @@
     Roboto,
     sans-serif;
   line-height: 1.4;
+}
+
+/* Team color, inherited by everything inside the element */
+.team-0 {
+  --team: var(--team-0);
+}
+.team-1 {
+  --team: var(--team-1);
+}
+.team-2 {
+  --team: var(--team-2);
+}
+.team-3 {
+  --team: var(--team-3);
 }
 
 * {
@@ -112,15 +128,10 @@ h3 {
   min-height: 36px;
   padding: 0.25rem;
 }
-.btn.team-0 {
-  background: var(--team-0);
-  border-color: var(--team-0);
-  color: #200a06;
-}
-.btn.team-1 {
-  background: var(--team-1);
-  border-color: var(--team-1);
-  color: #04201d;
+.btn[class*='team-'] {
+  background: var(--team);
+  border-color: var(--team);
+  color: #14121f;
 }
 
 .chips {
@@ -202,11 +213,8 @@ h3 {
   min-height: 48px;
   width: 100%;
 }
-.field.team-0 input {
-  border-color: var(--team-0);
-}
-.field.team-1 input {
-  border-color: var(--team-1);
+.field input {
+  border-color: var(--team);
 }
 .field.inline {
   margin-top: 0.75rem;
@@ -264,9 +272,15 @@ h3 {
 }
 .scoreboard {
   display: grid;
-  grid-template-columns: 1fr 1fr auto;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) auto;
   gap: 0.75rem;
   align-items: center;
+}
+.scoreboard.teams-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+}
+.scoreboard.teams-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) auto;
 }
 .score {
   display: flex;
@@ -293,19 +307,12 @@ h3 {
   font-size: 0.9rem;
   color: var(--muted);
 }
-.score.team-0 .name {
-  color: var(--team-0);
+.score .name {
+  color: var(--team);
 }
-.score.team-1 .name {
-  color: var(--team-1);
-}
-.score.team-0.active {
-  border-color: var(--team-0);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--team-0) 30%, transparent);
-}
-.score.team-1.active {
-  border-color: var(--team-1);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--team-1) 30%, transparent);
+.score.active {
+  border-color: var(--team);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--team) 30%, transparent);
 }
 
 .stage {
@@ -392,11 +399,8 @@ h3 {
   padding: 0.6rem 0.75rem;
   min-width: 0;
 }
-.timeline-row.team-0 {
-  border-left-color: var(--team-0);
-}
-.timeline-row.team-1 {
-  border-left-color: var(--team-1);
+.timeline-row {
+  border-left-color: var(--team);
 }
 .timeline-row h3 {
   font-size: 0.95rem;
@@ -513,9 +517,18 @@ h3 {
 .game.table {
   height: 100dvh;
   min-height: 0;
-  grid-template-rows: 1fr auto 1fr;
+  grid-template-rows: minmax(0, 1fr) auto minmax(0, 1fr);
   gap: 0.6rem;
   padding: 0.6rem 16px;
+}
+.side {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  gap: 0.6rem;
+  min-height: 0;
+}
+.side.seats-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .half {
   min-height: 0;
@@ -531,13 +544,9 @@ h3 {
 .half.flipped {
   transform: rotate(180deg);
 }
-.half.team-0.active {
-  border-color: var(--team-0);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--team-0) 30%, transparent);
-}
-.half.team-1.active {
-  border-color: var(--team-1);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--team-1) 30%, transparent);
+.half.active {
+  border-color: var(--team);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--team) 30%, transparent);
 }
 .half-head {
   display: flex;
@@ -550,11 +559,8 @@ h3 {
   text-overflow: ellipsis;
   white-space: nowrap;
 }
-.half.team-0 .half-head h2 {
-  color: var(--team-0);
-}
-.half.team-1 .half-head h2 {
-  color: var(--team-1);
+.half .half-head h2 {
+  color: var(--team);
 }
 .half-head .badge {
   background: var(--accent);
@@ -645,6 +651,47 @@ h3 {
   flex-basis: 100%;
   text-align: center;
   margin: 0;
+}
+
+/* Two teams side by side: less room per team, so everything is a bit tighter */
+.seats-2 .half {
+  gap: 0.4rem;
+  padding: 0.5rem 0.6rem;
+}
+.seats-2 .half-status {
+  gap: 0.4rem 0.6rem;
+}
+.seats-2 .lead {
+  flex-basis: 150px;
+  font-size: 0.95rem;
+}
+.seats-2 .btn {
+  font-size: 0.85rem;
+  padding: 0.4rem 0.7rem;
+  min-height: 44px;
+}
+.seats-2 .reveal {
+  max-width: 60%;
+  padding: 0.3rem 0.6rem;
+}
+.seats-2 .reveal .year {
+  font-size: 1.6rem;
+}
+.seats-2 .reveal .song {
+  min-width: 0;
+  font-size: 0.9rem;
+}
+.seats-2 .gap {
+  min-width: 44px;
+  min-height: 44px;
+}
+.seats-2 .timeline .card {
+  align-content: center;
+}
+.seats-2 .timeline .card.marked {
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1.4rem;
 }
 
 .fireworks {

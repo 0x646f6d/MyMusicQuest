@@ -3,6 +3,7 @@ import { createSpotifyProvider } from '../audio/spotifyConnect';
 import { isLoggedIn, isSpotifyConfigured, login, logout } from '../auth/spotifyAuth';
 import { clearPlayed, loadPlayed, orderForDeck } from '../data/history';
 import { allSongs, filterSongs, listDecades, listGenres } from '../data/pool';
+import { MAX_TEAMS, MIN_TEAMS } from '../game/engine';
 import type { Song } from '../game/types';
 import type { Settings } from '../settings';
 import { DevicePicker } from './DevicePicker';
@@ -16,6 +17,8 @@ interface Props {
   loginReady: boolean;
   loginError: string | null;
 }
+
+const TEAM_COUNTS = Array.from({ length: MAX_TEAMS - MIN_TEAMS + 1 }, (_, i) => MIN_TEAMS + i);
 
 const toggle = <T,>(list: T[], value: T): T[] =>
   list.includes(value) ? list.filter((v) => v !== value) : [...list, value];
@@ -39,7 +42,8 @@ export function SetupScreen({
   const set = (patch: Partial<Settings>) => onChange({ ...settings, ...patch });
 
   const spotifyReady = settings.audio === 'mock' || (loggedIn && settings.deviceId !== null);
-  const canStart = available.length >= 2 && spotifyReady;
+  const enoughSongs = available.length >= settings.teamCount;
+  const canStart = enoughSongs && spotifyReady;
 
   return (
     <main className="setup">
@@ -51,15 +55,28 @@ export function SetupScreen({
 
       <section className="panel">
         <h2>Teams</h2>
+        <div className="chips" role="group" aria-label="Anzahl der Teams">
+          {TEAM_COUNTS.map((n) => (
+            <button
+              type="button"
+              key={n}
+              className={`chip ${settings.teamCount === n ? 'on' : ''}`}
+              aria-pressed={settings.teamCount === n}
+              onClick={() => set({ teamCount: n })}
+            >
+              {n} Teams
+            </button>
+          ))}
+        </div>
         <div className="teams">
-          {settings.teamNames.map((name, i) => (
+          {settings.teamNames.slice(0, settings.teamCount).map((name, i) => (
             <label key={i} className={`field team-${i}`}>
               <span>Team {i + 1}</span>
               <input
                 value={name}
                 maxLength={20}
                 onChange={(e) => {
-                  const names = [...settings.teamNames] as [string, string];
+                  const names = [...settings.teamNames];
                   names[i] = e.target.value;
                   set({ teamNames: names });
                 }}
@@ -112,9 +129,9 @@ export function SetupScreen({
           </div>
         </label>
         <p className="hint">
-          Mit einem Jeton darf das andere Team Einspruch erheben und selbst eine Lücke wählen. Liegt
-          es richtig und das Team am Zug falsch, bekommt es die Karte. Wer Titel und Interpret weiß,
-          bekommt nach dem Aufdecken einen Jeton dazu.
+          Mit einem Jeton darf ein anderes Team Einspruch erheben und selbst eine Lücke wählen.
+          Liegt es richtig und das Team am Zug falsch, bekommt es die Karte. Wer Titel und Interpret
+          weiß, bekommt nach dem Aufdecken einen Jeton dazu.
         </p>
       </section>
 
@@ -147,7 +164,7 @@ export function SetupScreen({
             </button>
           ))}
         </div>
-        <p className={available.length < 2 ? 'error' : 'hint'}>
+        <p className={!enoughSongs ? 'error' : 'hint'}>
           {available.length} Lieder verfügbar, davon {unplayed} auf diesem Gerät noch nicht gespielt
         </p>
         {played.size > 0 && (
@@ -236,7 +253,8 @@ export function SetupScreen({
           </button>
         </div>
         <p className="hint">
-          Tisch: Das Tablet liegt quer in der Mitte, jedes Team sieht seine Bildschirmhälfte.
+          Tisch: Das Tablet liegt quer in der Mitte, jedes Team sieht seinen eigenen Bereich. Bei 3
+          oder 4 Teams sitzen je bis zu zwei Teams nebeneinander; gespielt wird im Uhrzeigersinn.
         </p>
       </section>
 

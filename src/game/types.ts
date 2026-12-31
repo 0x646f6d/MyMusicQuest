@@ -11,7 +11,8 @@ export interface Song {
   spotifyUri?: string;
 }
 
-export type TeamIndex = 0 | 1;
+/** Index into `GameState.teams` (2 to 4 teams, in turn order). */
+export type TeamIndex = number;
 
 export interface Team {
   name: string;
@@ -19,7 +20,7 @@ export interface Team {
   timeline: Song[];
 }
 
-/** 'pending': the active team has placed the song tentatively, the other team may challenge. */
+/** 'pending': the active team has placed the song tentatively, another team may challenge. */
 export type Phase = 'opening' | 'placing' | 'pending' | 'revealed' | 'finished';
 
 export interface Challenge {
@@ -43,7 +44,7 @@ export type RoundResult =
 
 export interface GameState {
   phase: Phase;
-  teams: [Team, Team];
+  teams: Team[];
   /** Team whose turn it is (only meaningful in 'placing', 'pending' and 'revealed'). */
   activeTeam: TeamIndex;
   /** Song currently being played, null when the game is over. */
@@ -56,13 +57,13 @@ export interface GameState {
   /** Tentative gap picked by the active team (phase 'pending'). */
   placement: number | null;
   /** Challenge tokens left per team. Missing in games saved before challenges existed. */
-  tokens?: [number, number];
+  tokens?: number[];
   /** Challenges are enabled (tokens at start > 0). Missing in older saved games. */
   challenges?: boolean;
   /** Per team: bonus token for naming title and artist already claimed this round. */
-  bonus?: [boolean, boolean];
+  bonus?: boolean[];
   /** Per team: tokens for naming the exact year already claimed this round. */
-  exact?: [boolean, boolean];
+  exact?: boolean[];
   result: RoundResult | null;
   winner: TeamIndex | 'draw' | null;
 }
@@ -70,7 +71,7 @@ export interface GameState {
 export type GameAction =
   | {
       type: 'start';
-      teamNames: [string, string];
+      teamNames: string[];
       songs: Song[];
       target: number;
       /** Challenge tokens per team (0 = no challenges). */
@@ -79,7 +80,8 @@ export type GameAction =
   | { type: 'claimOpening'; team: TeamIndex | null }
   | { type: 'place'; index: number }
   | { type: 'reveal' }
-  | { type: 'challenge'; index: number }
+  /** `team` challenges the tentative placement (one challenge per song, first come first served). */
+  | { type: 'challenge'; team: TeamIndex; index: number }
   /** Team named title and artist: one extra challenge token. */
   | { type: 'bonus'; team: TeamIndex }
   /** Team named the exact year: two extra challenge tokens. */

@@ -2,6 +2,8 @@ import { insertAt, insertSorted, isPlacementCorrect } from './rules';
 import type { Challenge, GameAction, GameState, RoundResult, TeamIndex, Team } from './types';
 
 export const DEFAULT_TARGET = 10;
+export const MIN_TEAMS = 2;
+export const MAX_TEAMS = 4;
 /** Tokens the active team pays to skip a song. */
 export const SKIP_COST = 3;
 /** Tokens a team gets for naming the exact year. */
@@ -29,18 +31,27 @@ export function createInitialState(): GameState {
   };
 }
 
-export const other = (team: TeamIndex): TeamIndex => (team === 0 ? 1 : 0);
+/** All team indices in turn order, starting with `first`. */
+export const teamOrder = (state: GameState, first: TeamIndex = 0): TeamIndex[] =>
+  state.teams.map((_, i) => (first + i) % state.teams.length);
 
-function withTeam(teams: [Team, Team], index: TeamIndex, team: Team): [Team, Team] {
-  return index === 0 ? [team, teams[1]] : [teams[0], team];
-}
+const withTeam = (teams: Team[], index: TeamIndex, team: Team): Team[] =>
+  teams.map((t, i) => (i === index ? team : t));
+
+/** Per-team token counts after `team` gained (or paid) `amount`. */
+const addTokens = (state: GameState, team: TeamIndex, amount: number): number[] =>
+  state.teams.map((_, i) => tokensOf(state, i) + (i === team ? amount : 0));
+
+/** Per-team flags with the one of `team` set. */
+const withFlag = (state: GameState, flags: boolean[] | undefined, team: TeamIndex): boolean[] =>
+  state.teams.map((_, i) => i === team || !!flags?.[i]);
 
 /** Challenge tokens left for `team` (0 for games saved before challenges existed). */
 export const tokensOf = (state: GameState, team: TeamIndex): number => state.tokens?.[team] ?? 0;
 
-/** Can the team that is not on turn still challenge? */
-export const canChallenge = (state: GameState): boolean =>
-  tokensOf(state, other(state.activeTeam)) > 0;
+/** Does `team` have what it takes to challenge the active team (not on turn, tokens left)? */
+export const canChallenge = (state: GameState, team: TeamIndex): boolean =>
+  team !== state.activeTeam && tokensOf(state, team) > 0;
 
 /** Can `team` still claim the bonus token for naming title and artist of the revealed song? */
 export const canClaimBonus = (state: GameState, team: TeamIndex): boolean =>
@@ -72,22 +83,22 @@ export function cardOwner(result: RoundResult): TeamIndex | null {
 
 /**
  * Reveals the current song placed at gap `index` by the active team, optionally
- * challenged by the other team at gap `challengeIndex` of the same timeline.
+ * challenged by another team at a different gap of the same timeline.
  * The active team wins ties; a challenger only gets the card if the active team was wrong.
  */
-function resolve(state: GameState, index: number, challengeIndex: number | null): GameState {
+function resolve(
+  state: GameState,
+  index: number,
+  by: { team: TeamIndex; index: number } | null,
+): GameState {
   const current = state.current!;
   const active = state.activeTeam;
   const team = state.teams[active];
   const correct = isPlacementCorrect(team.timeline, index, current.year);
   const challenge: Challenge | undefined =
-    challengeIndex === null
+    by === null
       ? undefined
-      : {
-          team: other(active),
-          index: challengeIndex,
-          correct: isPlacementCorrect(team.timeline, challengeIndex, current.year),
-        };
+      : { ...by, correct: isPlacementCorrect(team.timeline, by.index, current.year) };
   const winner = correct ? active : challenge?.correct ? challenge.team : null;
   let teams = state.teams;
   if (winner === active) {
@@ -112,9 +123,12 @@ function resolve(state: GameState, index: number, challengeIndex: number | null)
   };
 }
 
-function decideWinner(teams: [Team, Team]): TeamIndex | 'draw' {
-  const [a, b] = teams.map((t) => t.timeline.length);
-  return a === b ? 'draw' : a > b ? 0 : 1;
+/** Team with the most cards, 'draw' if several teams share the lead. */
+function decideWinner(teams: Team[]): TeamIndex | 'draw' {
+  const counts = teams.map((t) => t.timeline.length);
+  const max = Math.max(...counts);
+  const leader = counts.indexOf(max);
+  return counts.lastIndexOf(max) === leader ? leader : 'draw';
 }
 
 function finish(state: GameState): GameState {
@@ -127,12 +141,11 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       const [first, ...deck] = action.songs;
       const base: GameState = {
         ...createInitialState(),
-        teams: [
-          { name: action.teamNames[0], timeline: [] },
-          { name: action.teamNames[1], timeline: [] },
-        ],
+        teams: action.teamNames.map((name) => ({ name, timeline: [] })),
         target: action.target,
-        tokens: [action.tokens ?? 0, action.tokens ?? 0],
+        tokens: action.teamNames.map(() => action.tokens ?? 0),
+        bonus: action.teamNames.map(() => false),
+        exact: action.teamNames.map(() => false),
         challenges: (action.tokens ?? 0) > 0,
       };
       if (!first) return finish(base);
@@ -163,7 +176,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       if ((state.phase !== 'placing' && state.phase !== 'pending') || !state.current) return state;
       const { timeline } = state.teams[state.activeTeam];
       if (action.index < 0 || action.index > timeline.length) return state;
-      // With challenges on, a placement stays tentative even if the other team is out of
+      // With challenges on, a placement stays tentative even if the other teams are out of
       // tokens, so every turn works the same way and a mis-tap can still be corrected.
       // The first card of a team can't be wrong, so there is nothing to challenge.
       if (state.challenges && timeline.length > 0) {
@@ -178,41 +191,42 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
     }
 
     case 'challenge': {
-      if (state.phase !== 'pending' || state.placement === null || !canChallenge(state)) {
+      if (!state.teams[action.team]) return state;
+      if (
+        state.phase !== 'pending' ||
+        state.placement === null ||
+        !canChallenge(state, action.team)
+      ) {
         return state;
       }
       const { timeline } = state.teams[state.activeTeam];
       if (action.index === state.placement || action.index < 0 || action.index > timeline.length) {
         return state;
       }
-      const challenger = other(state.activeTeam);
-      const tokens: [number, number] = [tokensOf(state, 0), tokensOf(state, 1)];
-      tokens[challenger] -= 1;
-      return resolve({ ...state, tokens }, state.placement, action.index);
+      const tokens = addTokens(state, action.team, -1);
+      return resolve({ ...state, tokens }, state.placement, {
+        team: action.team,
+        index: action.index,
+      });
     }
 
     case 'bonus': {
       if (!canClaimBonus(state, action.team)) return state;
-      const tokens: [number, number] = [tokensOf(state, 0), tokensOf(state, 1)];
-      tokens[action.team] += 1;
-      const bonus: [boolean, boolean] = [!!state.bonus?.[0], !!state.bonus?.[1]];
-      bonus[action.team] = true;
+      const tokens = addTokens(state, action.team, 1);
+      const bonus = withFlag(state, state.bonus, action.team);
       return { ...state, tokens, bonus };
     }
 
     case 'exactYear': {
       if (!canClaimExactYear(state, action.team)) return state;
-      const tokens: [number, number] = [tokensOf(state, 0), tokensOf(state, 1)];
-      tokens[action.team] += EXACT_YEAR_TOKENS;
-      const exact: [boolean, boolean] = [!!state.exact?.[0], !!state.exact?.[1]];
-      exact[action.team] = true;
+      const tokens = addTokens(state, action.team, EXACT_YEAR_TOKENS);
+      const exact = withFlag(state, state.exact, action.team);
       return { ...state, tokens, exact };
     }
 
     case 'skip': {
       if (!canSkip(state) || !state.current) return state;
-      const tokens: [number, number] = [tokensOf(state, 0), tokensOf(state, 1)];
-      tokens[state.activeTeam] -= SKIP_COST;
+      const tokens = addTokens(state, state.activeTeam, -SKIP_COST);
       const discarded = [...state.discarded, state.current];
       const [next, ...deck] = state.deck;
       if (!next) return finish({ ...state, tokens, discarded });
@@ -254,12 +268,14 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       return {
         ...state,
         phase: openingUnclaimed ? 'opening' : 'placing',
-        activeTeam: openingUnclaimed ? state.activeTeam : other(state.activeTeam),
+        activeTeam: openingUnclaimed
+          ? state.activeTeam
+          : (state.activeTeam + 1) % state.teams.length,
         current: next,
         deck,
         placement: null,
-        bonus: [false, false],
-        exact: [false, false],
+        bonus: state.teams.map(() => false),
+        exact: state.teams.map(() => false),
         result: null,
       };
     }

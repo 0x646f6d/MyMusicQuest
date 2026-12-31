@@ -92,3 +92,50 @@ test('toggles fullscreen', async ({ page }) => {
   await page.getByRole('button', { name: 'Vollbild beenden' }).click();
   await expect(page.getByRole('button', { name: 'Vollbild', exact: true })).toBeVisible();
 });
+
+for (const count of [3, 4]) {
+  for (const layout of ['Tisch (Teams sitzen gegenüber)', 'Klassisch']) {
+    test(`plays a complete game with ${count} teams (${layout})`, async ({ page }) => {
+      const names = ['Füchse', 'Eulen', 'Dachse', 'Luchse'].slice(0, count);
+      await page.goto('./');
+      await page.getByRole('button', { name: `${count} Teams` }).click();
+      for (const [i, name] of names.entries()) await page.getByLabel(`Team ${i + 1}`).fill(name);
+      for (let i = 0; i < 7; i++)
+        await page.getByRole('button', { name: 'weniger', exact: true }).click();
+      await page.getByRole('button', { name: 'Ohne Ton' }).click();
+      await page.getByRole('button', { name: '50er' }).click();
+      await page.getByRole('button', { name: layout }).click();
+      await page.getByRole('button', { name: 'Spiel starten' }).click();
+
+      // the opening goes to the last team, then every other team places its first card in turn
+      const last = names[count - 1];
+      await page.getByRole('button', { name: `${last} wusste es` }).click();
+      await page.getByRole('button', { name: 'Weiter' }).first().click();
+      for (const name of names.slice(0, -1)) {
+        await expect(page.getByText(`${name} ist dran`).first()).toBeVisible();
+        await page.getByRole('button', { name: 'Hier einordnen' }).click();
+        await page.getByRole('button', { name: 'Weiter' }).first().click();
+      }
+
+      // the last team challenges, picking a gap in the active team's timeline
+      await expect(page.getByText(`${last} ist dran`).first()).toBeVisible();
+      await page.locator('.gap').first().click();
+      const challenge = page.getByRole('button', { name: /Einspruch!/ });
+      await expect(challenge).toHaveCount(count - 1);
+      await challenge.last().click();
+      await expect(challenge).toHaveCount(0);
+      await page.locator('.gap').first().click();
+      await expect(page.getByText('✋ 2')).toHaveCount(1);
+
+      const end = page.getByText(/gewinnt!|Unentschieden!/).first();
+      for (let i = 0; i < 300 && !(await end.isVisible()); i++) {
+        const next = page.getByRole('button', { name: 'Weiter' }).first();
+        const reveal = page.getByRole('button', { name: 'Aufdecken' });
+        if (await next.isVisible()) await next.click();
+        else if (await reveal.isVisible()) await reveal.click();
+        else await page.locator('.gap').first().click();
+      }
+      await expect(end).toBeVisible();
+    });
+  }
+}

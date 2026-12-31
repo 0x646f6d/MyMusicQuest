@@ -53,7 +53,7 @@ export default function App() {
   const startGame = (songs: Song[]) => {
     dispatch({
       type: 'start',
-      teamNames: settings.teamNames,
+      teamNames: settings.teamNames.slice(0, settings.teamCount),
       songs,
       target: settings.target,
       tokens: settings.challengeTokens,

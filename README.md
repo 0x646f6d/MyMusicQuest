@@ -1,18 +1,18 @@
 # MyMusicQuest
 
-Musik-Zeitleisten-Spiel für zwei Teams: Ein Lied läuft, das Team am Zug ordnet es nach Erscheinungsjahr in seine Zeitleiste ein. Wer zuerst die festgelegte Anzahl an Karten hat, gewinnt.
+Musik-Zeitleisten-Spiel für 2 bis 4 Teams: Ein Lied läuft, das Team am Zug ordnet es nach Erscheinungsjahr in seine Zeitleiste ein. Wer zuerst die festgelegte Anzahl an Karten hat, gewinnt.
 
-Die App ist eine PWA für das Tablet. Im Tisch-Modus liegt das Tablet quer zwischen den Teams, und jedes Team sieht seine eigene Bildschirmhälfte. Die Musik läuft über **Spotify Connect** auf einem beliebigen Gerät (Handy, Laptop, Box, TV, Tablet). Hintergründe, Entscheidungen und Backlog stehen in [CLAUDE.md](CLAUDE.md).
+Die App ist eine PWA für das Tablet. Im Tisch-Modus liegt das Tablet quer zwischen den Teams, und jedes Team sieht seinen eigenen Bereich (bei 3 oder 4 Teams sitzen bis zu zwei nebeneinander, gespielt wird im Uhrzeigersinn). Die Musik läuft über **Spotify Connect** auf einem beliebigen Gerät (Handy, Laptop, Box, TV, Tablet). Hintergründe, Entscheidungen und Backlog stehen in [CLAUDE.md](CLAUDE.md).
 
 **Live:** https://0x646f6d.github.io/MyMusicQuest/
 
 ## Spielregeln
 
-1. **Eröffnung:** Das erste Lied läuft. Das Team, das zuerst Titel oder Interpret nennt, bekommt die Karte (Tipp auf „… wusste es“). Weiß es keiner, kommt das nächste Lied. Danach ist das andere Team dran.
+1. **Eröffnung:** Das erste Lied läuft. Das Team, das zuerst Titel oder Interpret nennt, bekommt die Karte (Tipp auf „… wusste es“). Weiß es keiner, kommt das nächste Lied. Danach ist das nächste Team dran.
 2. **Zug:** Ein Lied läuft verdeckt. Das Team am Zug tippt auf die Lücke (`+`) in seiner Zeitleiste, an der das Lied seiner Meinung nach liegt.
 3. **Aufdecken:** Liegt das Lied richtig (Jahr ≥ linker Nachbar und ≤ rechter Nachbar), bleibt die Karte. Sonst wird sie verworfen.
-4. **Einspruch:** Jedes Team hat Einspruch-Jetons (Standard 3, in der Einrichtung einstellbar, 0 = aus). Nach dem Einordnen kann das Team am Zug die Stelle noch ändern und dann „Aufdecken“ tippen. Vorher darf das andere Team, sofern es noch Jetons hat, „Einspruch!“ tippen und mit einem Jeton selbst eine Lücke in der Zeitleiste des Teams am Zug wählen. Liegt das Team am Zug falsch und der Einspruch richtig, bekommt das einsprechende Team die Karte. Der Jeton ist in jedem Fall verbraucht. Wer Titel und Interpret weiß, tippt nach dem Aufdecken „Titel & Interpret gewusst“ und bekommt einen Jeton dazu (beide Teams, einmal pro Lied). Wer die Jahreszahl genau weiß, tippt „Jahr genau gewusst“ und bekommt zwei Jetons dazu. Das Team am Zug kann vor dem Aufdecken mit drei Jetons ein Lied überspringen und bekommt dafür ein neues.
-5. Die Teams wechseln sich ab. Das erste Team mit N Karten (Standard 10) gewinnt. Sind alle Lieder gespielt, gewinnt das Team mit mehr Karten.
+4. **Einspruch:** Jedes Team hat Einspruch-Jetons (Standard 3, in der Einrichtung einstellbar, 0 = aus). Nach dem Einordnen kann das Team am Zug die Stelle noch ändern und dann „Aufdecken“ tippen. Vorher darf ein anderes Team, sofern es noch Jetons hat, „Einspruch!“ tippen und mit einem Jeton selbst eine Lücke in der Zeitleiste des Teams am Zug wählen. Liegt das Team am Zug falsch und der Einspruch richtig, bekommt das einsprechende Team die Karte. Der Jeton ist in jedem Fall verbraucht. Pro Lied gibt es nur einen Einspruch: Bei 3 oder 4 Teams zählt, wer zuerst tippt. Wer Titel und Interpret weiß, tippt nach dem Aufdecken „Titel & Interpret gewusst“ und bekommt einen Jeton dazu (jedes Team, einmal pro Lied). Wer die Jahreszahl genau weiß, tippt „Jahr genau gewusst“ und bekommt zwei Jetons dazu. Das Team am Zug kann vor dem Aufdecken mit drei Jetons ein Lied überspringen und bekommt dafür ein neues.
+5. Die Teams kommen reihum dran. Das erste Team mit N Karten (Standard 10) gewinnt. Sind alle Lieder gespielt, gewinnt das Team mit mehr Karten.
 
 ## Spotify einrichten (einmalig)
 

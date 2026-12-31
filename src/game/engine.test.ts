@@ -24,7 +24,7 @@ function start(years: number[], target = 10, tokens = 0): GameState {
   });
 }
 
-const years = (state: GameState, team: 0 | 1) => state.teams[team].timeline.map((s) => s.year);
+const years = (state: GameState, team: number) => state.teams[team].timeline.map((s) => s.year);
 
 describe('gameReducer', () => {
   it('starts in the opening phase with the first song', () => {
@@ -172,16 +172,20 @@ describe('challenges', () => {
   });
 
   it('still places tentatively when the other team is out of tokens', () => {
-    const noTokens = { ...ready(), tokens: [1, 0] as [number, number] };
+    const noTokens = { ...ready(), tokens: [1, 0] };
     let state = gameReducer(noTokens, { type: 'place', index: 1 });
     expect(state.phase).toBe('pending');
-    expect(gameReducer(state, { type: 'challenge', index: 0 })).toBe(state);
+    expect(gameReducer(state, { type: 'challenge', team: 1, index: 0 })).toBe(state);
     state = gameReducer(state, { type: 'reveal' });
     expect(state.phase).toBe('revealed');
   });
 
   it('gives the card to a successful challenger, sorted into its timeline', () => {
-    const state = run(ready(), { type: 'place', index: 1 }, { type: 'challenge', index: 0 });
+    const state = run(
+      ready(),
+      { type: 'place', index: 1 },
+      { type: 'challenge', team: 1, index: 0 },
+    );
     expect(state.result).toMatchObject({
       correct: false,
       challenge: { team: 1, index: 0, correct: true },
@@ -194,7 +198,11 @@ describe('challenges', () => {
   });
 
   it('costs a token and keeps the card with the active team when it was right', () => {
-    const state = run(ready(), { type: 'place', index: 0 }, { type: 'challenge', index: 1 });
+    const state = run(
+      ready(),
+      { type: 'place', index: 0 },
+      { type: 'challenge', team: 1, index: 1 },
+    );
     expect(state.result).toMatchObject({ correct: true, challenge: { correct: false }, winner: 0 });
     expect(years(state, 0)).toEqual([1970, 1980]);
     expect(years(state, 1)).toEqual([1990]);
@@ -206,7 +214,7 @@ describe('challenges', () => {
     const state = run(
       ready([1980, 1990, 1980]),
       { type: 'place', index: 0 },
-      { type: 'challenge', index: 1 },
+      { type: 'challenge', team: 1, index: 1 },
     );
     expect(state.result).toMatchObject({ correct: true, challenge: { correct: true }, winner: 0 });
     expect(years(state, 1)).toEqual([1990]);
@@ -225,7 +233,7 @@ describe('challenges', () => {
       { type: 'place', index: 0 },
     );
     expect(state.phase).toBe('pending');
-    state = gameReducer(state, { type: 'challenge', index: 2 });
+    state = gameReducer(state, { type: 'challenge', team: 1, index: 2 });
     expect(state.result).toMatchObject({
       correct: false,
       challenge: { correct: false },
@@ -236,18 +244,18 @@ describe('challenges', () => {
 
   it('ignores invalid challenges', () => {
     const pending = gameReducer(ready(), { type: 'place', index: 1 });
-    expect(gameReducer(pending, { type: 'challenge', index: 1 })).toBe(pending);
-    expect(gameReducer(pending, { type: 'challenge', index: 5 })).toBe(pending);
-    const noTokens = { ...pending, tokens: [1, 0] as [number, number] };
-    expect(gameReducer(noTokens, { type: 'challenge', index: 0 })).toBe(noTokens);
-    expect(gameReducer(ready(), { type: 'challenge', index: 0 })).toEqual(ready());
+    expect(gameReducer(pending, { type: 'challenge', team: 1, index: 1 })).toBe(pending);
+    expect(gameReducer(pending, { type: 'challenge', team: 1, index: 5 })).toBe(pending);
+    const noTokens = { ...pending, tokens: [1, 0] };
+    expect(gameReducer(noTokens, { type: 'challenge', team: 1, index: 0 })).toBe(noTokens);
+    expect(gameReducer(ready(), { type: 'challenge', team: 1, index: 0 })).toEqual(ready());
   });
 
   it('lets a team win through a challenge', () => {
     const state = run(
       ready(undefined, 2),
       { type: 'place', index: 1 },
-      { type: 'challenge', index: 0 },
+      { type: 'challenge', team: 1, index: 0 },
       { type: 'next' },
     );
     expect(state.phase).toBe('finished');
@@ -403,5 +411,87 @@ describe('songs that are unavailable', () => {
   it('finishes the game when the pool is empty', () => {
     const state = gameReducer(start([1980]), { type: 'unavailable', id: 's0' });
     expect(state.phase).toBe('finished');
+  });
+});
+
+describe('three and four teams', () => {
+  const startWith = (n: number, songYears: number[], target = 10, tokens = 1) =>
+    gameReducer(createInitialState(), {
+      type: 'start',
+      teamNames: ['A', 'B', 'C', 'D'].slice(0, n),
+      songs: songYears.map((y, i) => song(y, `s${i}`)),
+      target,
+      tokens,
+    });
+  // every team gets one card (A: 1980, B: 1990, C: 2000), then A places 1970 wrongly
+  const pending = (target = 10) =>
+    run(
+      startWith(3, [1980, 1990, 2000, 1970, 2010], target),
+      { type: 'claimOpening', team: 0 },
+      { type: 'next' },
+      { type: 'place', index: 0 },
+      { type: 'next' },
+      { type: 'place', index: 0 },
+      { type: 'next' },
+      { type: 'place', index: 1 },
+    );
+
+  it.each([3, 4])('goes round all %i teams, starting after the opening winner', (n) => {
+    let state = run(startWith(n, [1, 2, 3, 4, 5, 6, 7]), { type: 'claimOpening', team: 1 });
+    const turns: number[] = [];
+    for (let i = 0; i < n; i++) {
+      state = gameReducer(state, { type: 'next' });
+      turns.push(state.activeTeam);
+      state = run(state, { type: 'place', index: 0 }, { type: 'reveal' });
+    }
+    expect(turns).toEqual(n === 3 ? [2, 0, 1] : [2, 3, 0, 1]);
+  });
+
+  it('lets any other team challenge, only that team pays and gets the card', () => {
+    const state = gameReducer(pending(), { type: 'challenge', team: 2, index: 0 });
+    expect(state.result).toMatchObject({ team: 0, challenge: { team: 2 }, winner: 2 });
+    expect(years(state, 2)).toEqual([1970, 2000]);
+    expect(years(state, 1)).toEqual([1990]);
+    expect(state.tokens).toEqual([1, 1, 0]);
+    // one challenge per song
+    expect(gameReducer(state, { type: 'challenge', team: 1, index: 0 })).toBe(state);
+    expect(gameReducer(state, { type: 'next' }).activeTeam).toBe(1);
+  });
+
+  it('rejects challenges by the active team, unknown teams and teams without tokens', () => {
+    const state = { ...pending(), tokens: [1, 0, 1] };
+    for (const team of [0, 1, 3]) {
+      expect(gameReducer(state, { type: 'challenge', team, index: 0 })).toBe(state);
+    }
+  });
+
+  it('gives bonus tokens to every team', () => {
+    const state = run(
+      pending(),
+      { type: 'reveal' },
+      { type: 'bonus', team: 2 },
+      { type: 'exactYear', team: 1 },
+    );
+    expect(state.tokens).toEqual([1, 3, 2]);
+    expect(state.bonus).toEqual([false, false, true]);
+  });
+
+  it('lets the third team win', () => {
+    const state = run(pending(2), { type: 'challenge', team: 2, index: 0 }, { type: 'next' });
+    expect(state.winner).toBe(2);
+  });
+
+  it('is a draw only if the leading teams are tied', () => {
+    const cards = (counts: number[]) => ({
+      ...startWith(counts.length, [1980]),
+      teams: counts.map((c, t) => ({
+        name: `T${t}`,
+        timeline: Array.from({ length: c }, (_, i) => song(1950 + i)),
+      })),
+    });
+    const end = (counts: number[]) =>
+      gameReducer(cards(counts), { type: 'unavailable', id: 's0' }).winner;
+    expect(end([1, 1, 3, 2])).toBe(2);
+    expect(end([3, 1, 3])).toBe('draw');
   });
 });

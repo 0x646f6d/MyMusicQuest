@@ -7,7 +7,7 @@ import {
   canSkip,
   cardOwner,
   EXACT_YEAR_TOKENS,
-  other,
+  teamOrder,
   SKIP_COST,
   tokensOf,
 } from '../game/engine';
@@ -32,9 +32,12 @@ export function GameScreen({ game, dispatch, provider, layout, onExit }: Props) 
   const { phase, current, teams, activeTeam, result, placement } = game;
   const [audioError, setAudioError] = useState<string | null>(null);
   const [showHost, setShowHost] = useState(false);
-  // id of the song the other team is challenging (classic layout), so the mode ends with the round
-  const [challengedId, setChallengedId] = useState<string | null>(null);
-  const challenging = phase === 'pending' && challengedId === current?.id;
+  // challenging team (classic layout), bound to the song so the mode ends with the round
+  const [challenge, setChallenge] = useState<{ songId: string; team: TeamIndex } | null>(null);
+  const challenger =
+    phase === 'pending' && challenge?.songId === current?.id ? (challenge?.team ?? null) : null;
+  const challenging = challenger !== null;
+  const order = teamOrder(game);
   const hidden = phase === 'opening' || phase === 'placing' || phase === 'pending';
   const turnOf =
     phase === 'placing' ||
@@ -42,7 +45,7 @@ export function GameScreen({ game, dispatch, provider, layout, onExit }: Props) 
     (phase === 'revealed' && result?.type === 'placement')
       ? activeTeam
       : null;
-  const showTokens = !!game.challenges || tokensOf(game, 0) > 0 || tokensOf(game, 1) > 0;
+  const showTokens = !!game.challenges || order.some((i) => tokensOf(game, i) > 0);
 
   const reportError = (e: Error) => setAudioError(e.message);
 
@@ -136,8 +139,8 @@ export function GameScreen({ game, dispatch, provider, layout, onExit }: Props) 
   return (
     <main className="game">
       {phase === 'finished' && <Fireworks />}
-      <header className="scoreboard">
-        {([0, 1] as TeamIndex[]).map((i) => (
+      <header className={`scoreboard teams-${teams.length}`}>
+        {order.map((i) => (
           <div key={i} className={`score team-${i} ${turnOf === i ? 'active' : ''}`}>
             <span className="name">
               {teams[i].name}
@@ -202,7 +205,7 @@ export function GameScreen({ game, dispatch, provider, layout, onExit }: Props) 
               )}
             </div>
             <div className="instructions">
-              <Instructions game={game} challenging={challenging} />
+              <Instructions game={game} challenger={challenger} />
               {audioError && (
                 <p className="error" role="alert">
                   {audioError}{' '}
@@ -213,7 +216,7 @@ export function GameScreen({ game, dispatch, provider, layout, onExit }: Props) 
               )}
               {phase === 'opening' && (
                 <div className="row">
-                  {([0, 1] as TeamIndex[]).map((i) => (
+                  {order.map((i) => (
                     <button
                       type="button"
                       key={i}
@@ -243,20 +246,31 @@ export function GameScreen({ game, dispatch, provider, layout, onExit }: Props) 
                       Aufdecken
                     </button>
                   )}
-                  <button
-                    type="button"
-                    className={
-                      challenging ? 'btn big secondary' : `btn big team-${other(activeTeam)}`
-                    }
-                    disabled={!challenging && !canChallenge(game)}
-                    onClick={() => setChallengedId(challenging ? null : (current?.id ?? null))}
-                  >
-                    {challenging
-                      ? 'Abbrechen'
-                      : canChallenge(game)
-                        ? `Einspruch! (${teams[other(activeTeam)].name})`
-                        : `${teams[other(activeTeam)].name}: keine Jetons`}
-                  </button>
+                  {challenging ? (
+                    <button
+                      type="button"
+                      className="btn big secondary"
+                      onClick={() => setChallenge(null)}
+                    >
+                      Abbrechen
+                    </button>
+                  ) : (
+                    teamOrder(game, activeTeam)
+                      .slice(1)
+                      .map((i) => (
+                        <button
+                          type="button"
+                          key={i}
+                          className={`btn big team-${i}`}
+                          disabled={!canChallenge(game, i)}
+                          onClick={() => current && setChallenge({ songId: current.id, team: i })}
+                        >
+                          {canChallenge(game, i)
+                            ? `Einspruch! (${teams[i].name})`
+                            : `${teams[i].name}: keine Jetons`}
+                        </button>
+                      ))
+                  )}
                 </div>
               )}
               {(phase === 'placing' || phase === 'pending') && game.challenges && !challenging && (
@@ -271,7 +285,7 @@ export function GameScreen({ game, dispatch, provider, layout, onExit }: Props) 
               )}
               {phase === 'revealed' && game.challenges && result?.type === 'placement' && (
                 <div className="row">
-                  {([0, 1] as TeamIndex[]).map((i) =>
+                  {order.map((i) =>
                     canClaimExactYear(game, i) ? (
                       <button
                         type="button"
@@ -291,7 +305,7 @@ export function GameScreen({ game, dispatch, provider, layout, onExit }: Props) 
               )}
               {phase === 'revealed' && game.challenges && result?.type === 'placement' && (
                 <div className="row">
-                  {([0, 1] as TeamIndex[]).map((i) =>
+                  {order.map((i) =>
                     canClaimBonus(game, i) ? (
                       <button
                         type="button"
@@ -318,26 +332,26 @@ export function GameScreen({ game, dispatch, provider, layout, onExit }: Props) 
           </section>
 
           <section className="timelines">
-            {([activeTeam, activeTeam === 0 ? 1 : 0] as TeamIndex[]).map((i, order) => (
-              <div key={i} className={`timeline-row team-${i} ${order === 0 ? 'main' : ''}`}>
+            {teamOrder(game, activeTeam).map((i, pos) => (
+              <div key={i} className={`timeline-row team-${i} ${pos === 0 ? 'main' : ''}`}>
                 <h3>{teams[i].name}</h3>
                 <Timeline
                   songs={teams[i].timeline}
-                  compact={order !== 0}
+                  compact={pos !== 0}
                   highlightId={
                     phase === 'revealed' && result && cardOwner(result) === i
                       ? current?.id
                       : undefined
                   }
                   markedGap={
-                    phase === 'pending' && order === 0 ? (placement ?? undefined) : undefined
+                    phase === 'pending' && pos === 0 ? (placement ?? undefined) : undefined
                   }
                   onPick={
-                    (phase === 'placing' || phase === 'pending') && order === 0
+                    (phase === 'placing' || phase === 'pending') && pos === 0
                       ? (index) => {
-                          if (!challenging) return dispatch({ type: 'place', index });
-                          setChallengedId(null);
-                          dispatch({ type: 'challenge', index });
+                          if (challenger === null) return dispatch({ type: 'place', index });
+                          setChallenge(null);
+                          dispatch({ type: 'challenge', team: challenger, index });
                         }
                       : undefined
                   }
@@ -351,7 +365,7 @@ export function GameScreen({ game, dispatch, provider, layout, onExit }: Props) 
   );
 }
 
-function Instructions({ game, challenging }: { game: GameState; challenging: boolean }) {
+function Instructions({ game, challenger }: { game: GameState; challenger: TeamIndex | null }) {
   const { phase, teams, activeTeam, result, current } = game;
   if (phase === 'opening') {
     return (
@@ -367,19 +381,22 @@ function Instructions({ game, challenging }: { game: GameState; challenging: boo
     );
   }
   if (phase === 'pending') {
-    const challenger = teams[other(activeTeam)].name;
-    return challenging ? (
+    const others = teamOrder(game, activeTeam).slice(1);
+    const able = others.filter((i) => canChallenge(game, i));
+    return challenger !== null ? (
       <p className="lead">
-        <strong>{challenger}</strong> erhebt Einspruch: Tippt auf die Stelle in der Zeitleiste von{' '}
-        {teams[activeTeam].name}, an der das Lied eurer Meinung nach liegt.
+        <strong>{teams[challenger].name}</strong> erhebt Einspruch: Tippt auf die Stelle in der
+        Zeitleiste von {teams[activeTeam].name}, an der das Lied eurer Meinung nach liegt.
       </p>
     ) : (
       <p className="lead">
         <strong>{teams[activeTeam].name}</strong> hat eingeordnet (die Stelle kann noch geändert
         werden).{' '}
-        {canChallenge(game)
-          ? `${challenger} kann mit einem Jeton Einspruch erheben.`
-          : `${challenger} hat keine Einspruch-Jetons mehr.`}
+        {able.length === 0
+          ? 'Niemand sonst hat noch Einspruch-Jetons.'
+          : able.length === 1
+            ? `${teams[able[0]].name} kann mit einem Jeton Einspruch erheben.`
+            : 'Die anderen Teams können mit einem Jeton Einspruch erheben – wer zuerst tippt.'}
       </p>
     );
   }

@@ -6,7 +6,7 @@ import {
   canSkip,
   cardOwner,
   EXACT_YEAR_TOKENS,
-  other,
+  teamOrder,
   SKIP_COST,
   tokensOf,
 } from '../game/engine';
@@ -24,29 +24,51 @@ interface Props {
 }
 
 /**
- * Tablet lies flat between the teams: each team gets the half of the screen
- * facing it, the far half is rotated by 180°. Shared controls sit in the middle.
+ * Seats per team count, as [far side, near side] from left to right. The turn
+ * order (0, 1, 2, …) runs clockwise around the tablet, starting at the near left.
+ */
+const SEATS: Record<number, [TeamIndex[], TeamIndex[]]> = {
+  2: [[1], [0]],
+  3: [[1], [0, 2]],
+  4: [
+    [1, 2],
+    [0, 3],
+  ],
+};
+
+/**
+ * Tablet lies flat between the teams: each team gets an area on the side it
+ * sits at, the far side is rotated by 180°. Shared controls sit in the middle.
  */
 export function TableLayout({ game, dispatch, hidden, controls, onNext, onExit }: Props) {
   const finished = game.phase === 'finished';
-  // id of the song the other team is challenging, so the mode ends with the round
-  const [challengedId, setChallengedId] = useState<string | null>(null);
-  const challenging = game.phase === 'pending' && challengedId === game.current?.id;
-  const setChallenging = (on: boolean) => setChallengedId(on ? (game.current?.id ?? null) : null);
-  const half = (team: TeamIndex, flipped?: boolean) => (
-    <TeamHalf
+  // challenging team, bound to the song so the mode ends with the round
+  const [challenge, setChallenge] = useState<{ songId: string; team: TeamIndex } | null>(null);
+  const challenger =
+    game.phase === 'pending' && challenge?.songId === game.current?.id
+      ? (challenge?.team ?? null)
+      : null;
+  const setChallenger = (team: TeamIndex | null) =>
+    setChallenge(team !== null && game.current ? { songId: game.current.id, team } : null);
+  const [far, near] = SEATS[game.teams.length];
+  const area = (team: TeamIndex, crowded: boolean, flipped?: boolean) => (
+    <TeamArea
+      key={team}
       team={team}
       game={game}
       dispatch={dispatch}
       onNext={onNext}
-      challenging={challenging}
-      setChallenging={setChallenging}
+      challenger={challenger}
+      setChallenger={setChallenger}
+      crowded={crowded}
       flipped={flipped}
     />
   );
   return (
     <main className="game table">
-      {half(1, true)}
+      <div className={`side seats-${far.length}`}>
+        {far.map((team) => area(team, far.length > 1, true))}
+      </div>
       <section className="center">
         {!finished && hidden && <span className="disc">?</span>}
         {!finished && controls}
@@ -65,33 +87,39 @@ export function TableLayout({ game, dispatch, hidden, controls, onNext, onExit }
           </button>
         )}
       </section>
-      {half(0)}
+      <div className={`side seats-${near.length}`}>
+        {near.map((team) => area(team, near.length > 1))}
+      </div>
     </main>
   );
 }
 
-interface HalfProps {
+interface AreaProps {
   team: TeamIndex;
   game: GameState;
   dispatch: Dispatch<GameAction>;
   onNext: () => void;
-  /** The other team is picking a gap for its challenge. */
-  challenging: boolean;
-  setChallenging: (on: boolean) => void;
+  /** Team that is picking a gap for its challenge, if any. */
+  challenger: TeamIndex | null;
+  setChallenger: (team: TeamIndex | null) => void;
+  /** Shares its side with another team: only show years, so the whole timeline fits. */
+  crowded: boolean;
   flipped?: boolean;
 }
 
-function TeamHalf({
+function TeamArea({
+  crowded,
   team,
   game,
   dispatch,
   onNext,
-  challenging,
-  setChallenging,
+  challenger,
+  setChallenger,
   flipped,
-}: HalfProps) {
+}: AreaProps) {
   const { phase, teams, activeTeam, result, current, placement } = game;
   const own = teams[team];
+  const challenging = challenger !== null;
   const isActive = activeTeam === team;
   const onTurn =
     (phase === 'placing' ||
@@ -99,9 +127,9 @@ function TeamHalf({
       (phase === 'revealed' && result?.type === 'placement')) &&
     isActive;
   const tokens = tokensOf(game, team);
-  const showTokens = !!game.challenges || tokens > 0 || tokensOf(game, other(team)) > 0;
-  // the challenging team picks a gap in the active team's timeline, shown on its own half
-  const pickForChallenge = challenging && !isActive;
+  const showTokens = !!game.challenges || teamOrder(game).some((i) => tokensOf(game, i) > 0);
+  // the challenging team picks a gap in the active team's timeline, shown in its own area
+  const pickForChallenge = challenger === team;
 
   return (
     <section
@@ -132,7 +160,7 @@ function TeamHalf({
             </span>
           </div>
         )}
-        <p className={`lead ${statusTone(game, team)}`}>{statusText(game, team, challenging)}</p>
+        <p className={`lead ${statusTone(game, team)}`}>{statusText(game, team, challenger)}</p>
         {phase === 'opening' && (
           <button
             type="button"
@@ -146,22 +174,19 @@ function TeamHalf({
           <button
             type="button"
             className="btn primary"
-            onClick={() => {
-              setChallenging(false);
-              dispatch({ type: 'reveal' });
-            }}
+            onClick={() => dispatch({ type: 'reveal' })}
           >
             Aufdecken
           </button>
         )}
-        {phase === 'pending' && !isActive && (
+        {phase === 'pending' && !isActive && (!challenging || pickForChallenge) && (
           <button
             type="button"
             className={challenging ? 'btn secondary' : `btn big team-${team}`}
-            disabled={!challenging && !canChallenge(game)}
-            onClick={() => setChallenging(!challenging)}
+            disabled={!challenging && !canChallenge(game, team)}
+            onClick={() => setChallenger(challenging ? null : team)}
           >
-            {challenging ? 'Abbrechen' : canChallenge(game) ? 'Einspruch!' : 'Keine Jetons'}
+            {challenging ? 'Abbrechen' : canChallenge(game, team) ? 'Einspruch!' : 'Keine Jetons'}
           </button>
         )}
         {(phase === 'placing' || phase === 'pending') &&
@@ -212,10 +237,11 @@ function TeamHalf({
           <Timeline
             songs={teams[activeTeam].timeline}
             wrap
+            compact={crowded}
             markedGap={placement ?? undefined}
             onPick={(index) => {
-              setChallenging(false);
-              dispatch({ type: 'challenge', index });
+              setChallenger(null);
+              dispatch({ type: 'challenge', team, index });
             }}
           />
         </>
@@ -223,12 +249,13 @@ function TeamHalf({
         <Timeline
           songs={own.timeline}
           wrap
+          compact={crowded}
           highlightId={
             phase === 'revealed' && result && cardOwner(result) === team ? current?.id : undefined
           }
           markedGap={phase === 'pending' && isActive ? (placement ?? undefined) : undefined}
           onPick={
-            // the placement is locked while the other team picks its challenge
+            // the placement is locked while another team picks its challenge
             (phase === 'placing' || phase === 'pending') && isActive && !challenging
               ? (index) => dispatch({ type: 'place', index })
               : undefined
@@ -244,15 +271,18 @@ function statusTone(game: GameState, team: TeamIndex): string {
   if (phase === 'revealed' && result?.type === 'placement') {
     const owner = cardOwner(result);
     // a successful challenge is good news only for the challenger
-    if (result.challenge && owner !== null) return owner === team ? 'good' : 'bad';
+    if (result.challenge && owner !== null) {
+      if (owner === team) return 'good';
+      return team === result.team || team === result.challenge.team ? 'bad' : '';
+    }
     return owner === null ? 'bad' : 'good';
   }
   if (phase === 'finished' && winner !== 'draw') return winner === team ? 'good' : '';
   return '';
 }
 
-/** Status line from the perspective of the team sitting at this half. */
-function statusText(game: GameState, team: TeamIndex, challenging: boolean): string {
+/** Status line from the perspective of the team sitting at this area. */
+function statusText(game: GameState, team: TeamIndex, challenger: TeamIndex | null): string {
   const { phase, teams, activeTeam, result, winner } = game;
   const activeName = teams[activeTeam].name;
   switch (phase) {
@@ -263,15 +293,16 @@ function statusText(game: GameState, team: TeamIndex, challenging: boolean): str
         ? 'Ihr seid dran: Wann ist das Lied erschienen? Tippt auf die passende Stelle.'
         : `${activeName} ist dran.`;
     case 'pending':
-      if (activeTeam === team) {
-        return challenging
-          ? `${teams[other(team)].name} erhebt Einspruch …`
-          : 'Eingeordnet! Ihr könnt die Stelle noch ändern, dann aufdecken.';
+      if (challenger !== null && challenger !== team) {
+        return `${teams[challenger].name} erhebt Einspruch …`;
       }
-      if (challenging) {
+      if (activeTeam === team) {
+        return 'Eingeordnet! Ihr könnt die Stelle noch ändern, dann aufdecken.';
+      }
+      if (challenger === team) {
         return `Tippt auf die Stelle bei ${activeName}, an der das Lied eurer Meinung nach liegt.`;
       }
-      return canChallenge(game)
+      return canChallenge(game, team)
         ? `${activeName} hat eingeordnet. Liegen sie falsch? Mit einem Einspruch-Jeton könnt ihr die Karte holen.`
         : `${activeName} hat eingeordnet. Ihr habt keine Einspruch-Jetons mehr.`;
     case 'revealed': {
